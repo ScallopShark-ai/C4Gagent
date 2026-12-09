@@ -1,0 +1,458 @@
+[
+  {
+    "id": "HumanEval/23",
+    "roles": [
+      "Algorithm Designer",
+      "Project Manager",
+      "Project Manager"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/20",
+    "roles": [
+      "Algorithm Designer",
+      "Project Manager",
+      "Project Manager"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/21",
+    "roles": [
+      "Algorithm Designer",
+      "Project Manager",
+      "Project Manager"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/34",
+    "roles": [
+      "Algorithm Designer",
+      "Project Manager",
+      "Project Manager"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/27",
+    "roles": [
+      "Algorithm Designer",
+      "Project Manager",
+      "Project Manager"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/18",
+    "roles": [
+      "Algorithm Designer",
+      "Project Manager",
+      "Project Manager"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/13",
+    "roles": [
+      "Algorithm Designer",
+      "Project Manager",
+      "Project Manager"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/1",
+    "roles": [
+      "Algorithm Designer",
+      "Project Manager",
+      "Project Manager"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/12",
+    "roles": [
+      "Algorithm Designer",
+      "Project Manager",
+      "Project Manager"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/17",
+    "roles": [
+      "Algorithm Designer",
+      "Project Manager",
+      "Project Manager"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/35",
+    "roles": [
+      "Algorithm Designer",
+      "Project Manager",
+      "Project Manager"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/36",
+    "roles": [
+      "Algorithm Designer",
+      "Project Manager",
+      "Project Manager"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/37",
+    "roles": [
+      "Algorithm Designer",
+      "Project Manager",
+      "Project Manager"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/19",
+    "roles": [
+      "Algorithm Designer",
+      "Project Manager",
+      "Project Manager"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/4",
+    "roles": [
+      "Algorithm Designer",
+      "Project Manager",
+      "Project Manager"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/2",
+    "roles": [
+      "Algorithm Designer",
+      "Project Manager",
+      "Project Manager"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/26",
+    "roles": [
+      "Algorithm Designer",
+      "Project Manager",
+      "Project Manager"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/3",
+    "roles": [
+      "Algorithm Designer",
+      "Project Manager",
+      "Project Manager"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/28",
+    "roles": [
+      "Algorithm Designer",
+      "Project Manager",
+      "Project Manager"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/8",
+    "roles": [
+      "Algorithm Designer",
+      "Project Manager",
+      "Project Manager"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/29",
+    "roles": [
+      "Algorithm Designer",
+      "Project Manager",
+      "Project Manager"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/38",
+    "roles": [
+      "Algorithm Designer",
+      "Project Manager",
+      "Project Manager"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 0.0
+  },
+  {
+    "id": "HumanEval/0",
+    "roles": [
+      "Algorithm Designer",
+      "Project Manager",
+      "Project Manager"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/24",
+    "roles": [
+      "Algorithm Designer",
+      "Project Manager",
+      "Project Manager"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  }
+]

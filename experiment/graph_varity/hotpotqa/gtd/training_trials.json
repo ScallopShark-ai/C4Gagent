@@ -1,0 +1,4281 @@
+{
+  "config": {
+    "benchmark": "hotpotqa",
+    "seed": 20261208,
+    "train_ids": [
+      "5a8d913c5542994ba4e3dcab",
+      "5a778df055429949eeb29ef2",
+      "5a7a97265542995eb53be874",
+      "5ab9599f5542996be2020498",
+      "5ae829a35542997ec2727737",
+      "5ae11d7955429901ffe4ad9f",
+      "5abbead2554299114383a098",
+      "5adcde0055429947343537b8",
+      "5ae0fbd5554299422ee9959b",
+      "5ae408f855429970de88d892",
+      "5ac42d2c5542997ea680ca1b",
+      "5ac01fa75542996f0d89cb29",
+      "5ac2476755429951e9e68520",
+      "5a83b9f1554299334474607a",
+      "5ac1ad085542994ab5c67dcb",
+      "5ac52eaf5542994611c8b3fc",
+      "5a78f4a255429974737f7921",
+      "5a7a329b5542996c55b2dd3a",
+      "5a891c6d554299669944a4b8",
+      "5a88c94a5542993b751ca84f",
+      "5a77e9225542992a6e59dfed",
+      "5a759b7e5542992db947368c",
+      "5a8762b15542996e4f3087bc",
+      "5ac3eb3b55429919431738b0",
+      "5a773da555429972597f14c5",
+      "5a8464035542990548d0b2a6",
+      "5add2a7a5542992ae4cec4c5",
+      "5a8f713d5542995b44242042",
+      "5a8329995542990548d0b1b2",
+      "5abe07345542991f661060af",
+      "5a8676025542994775f60773",
+      "5a864ac85542991e77181601",
+      "5abed8d35542997ec76fd380",
+      "5abfa1dc5542993fe9a41e16",
+      "5ac1c79f5542994ab5c67e15",
+      "5a7d07bd554299683c1c640d",
+      "5a72cc685542991f9a20c59b",
+      "5a7cab0355429935c91b528c",
+      "5adccab755429947343537a2",
+      "5a7e14865542997cc2c4751c",
+      "5ac39b48554299657fa290fd",
+      "5a7653325542992db9473762",
+      "5a8f5070554299458435d5ad",
+      "5ade6de555429939a52fe8b5",
+      "5abcf0d9554299114383a19f",
+      "5a790e7855429970f5fffe3d",
+      "5ac471da554299204fd21f4f",
+      "5ae61ec75542995703ce8b12",
+      "5ab3d1335542992ade7c6eb8",
+      "5ae392b15542990afbd1e18a"
+    ],
+    "training_digest": "2c56ac8a611b1cc8a10b92d34383d6846f23ca81d9e8680bf333a79cb4866f51",
+    "roles": [
+      "Knowlegable Expert",
+      "Critic",
+      "Mathematician"
+    ],
+    "role_profiles": [
+      "\nYou are a knowlegable expert in question answering.\nPlease give several key entities that need to be searched in wikipedia to solve the problem, for example: catfish effect, broken window effect, Shakespeare.\nIf there is no entity in the question that needs to be searched in Wikipedia, you don't have to provide it\n",
+      "\nYou are an excellent critic.\nPlease point out potential issues in other agent's analysis point by point.\n",
+      "\nYou are a mathematician who is good at math games, arithmetic calculation, and long-term planning.\n"
+    ],
+    "rounds": 1,
+    "model_requested": "claude-opus-4-8-v4-flash",
+    "topologies": {
+      "fully_connected": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "chain": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "star": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "random_0": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "random_1": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "random_2": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ]
+    },
+    "epochs": 10,
+    "batch_size": 16,
+    "diffusion_min_utility_inclusive": 0.0,
+    "edge_index_order": "release off-diagonal potential edges zipped with full row-major mask"
+  },
+  "trials": {
+    "5a8d913c5542994ba4e3dcab": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "5a778df055429949eeb29ef2": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "5a7a97265542995eb53be874": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "5ab9599f5542996be2020498": {
+      "fully_connected": {
+        "utility": 0.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "5ae829a35542997ec2727737": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 0.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 0.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 0.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "5ae11d7955429901ffe4ad9f": {
+      "fully_connected": {
+        "utility": 0.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 0.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 0.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 0.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 0.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 0.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "5abbead2554299114383a098": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 0.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 0.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "5adcde0055429947343537b8": {
+      "fully_connected": {
+        "utility": 0.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 0.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 0.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 0.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "5ae0fbd5554299422ee9959b": {
+      "fully_connected": {
+        "utility": 0.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 0.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 0.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 0.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 0.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 0.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "5ae408f855429970de88d892": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "5ac42d2c5542997ea680ca1b": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "5ac01fa75542996f0d89cb29": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 0.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "5ac2476755429951e9e68520": {
+      "fully_connected": {
+        "utility": 0.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 0.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 0.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 0.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 0.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "5a83b9f1554299334474607a": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "5ac1ad085542994ab5c67dcb": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 0.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "5ac52eaf5542994611c8b3fc": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "5a7a329b5542996c55b2dd3a": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "5a78f4a255429974737f7921": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "5a891c6d554299669944a4b8": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "5a77e9225542992a6e59dfed": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "5a88c94a5542993b751ca84f": {
+      "fully_connected": {
+        "utility": 0.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 0.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 0.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 0.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 0.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 0.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "5a759b7e5542992db947368c": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "5a8762b15542996e4f3087bc": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 0.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "5ac3eb3b55429919431738b0": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 0.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "5a773da555429972597f14c5": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 0.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "5add2a7a5542992ae4cec4c5": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "5a8464035542990548d0b2a6": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 0.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "5a8f713d5542995b44242042": {
+      "fully_connected": {
+        "utility": 0.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 0.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 0.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "5a8329995542990548d0b1b2": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "5a8676025542994775f60773": {
+      "fully_connected": {
+        "utility": 0.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 0.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "5abe07345542991f661060af": {
+      "fully_connected": {
+        "utility": 0.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 0.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 0.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 0.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 0.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 0.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "5a864ac85542991e77181601": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "5abfa1dc5542993fe9a41e16": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "5abed8d35542997ec76fd380": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 0.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 0.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "5ac1c79f5542994ab5c67e15": {
+      "fully_connected": {
+        "utility": 0.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 0.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 0.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 0.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 0.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "5a7d07bd554299683c1c640d": {
+      "fully_connected": {
+        "utility": 0.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 0.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 0.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 0.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 0.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 0.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "5a72cc685542991f9a20c59b": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "5a7cab0355429935c91b528c": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "5adccab755429947343537a2": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "5a7e14865542997cc2c4751c": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "5ac39b48554299657fa290fd": {
+      "fully_connected": {
+        "utility": 0.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 0.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 0.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 0.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "5a7653325542992db9473762": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "5a8f5070554299458435d5ad": {
+      "fully_connected": {
+        "utility": 0.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 0.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 0.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 0.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "5ade6de555429939a52fe8b5": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "5abcf0d9554299114383a19f": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "5a790e7855429970f5fffe3d": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 0.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "5ac471da554299204fd21f4f": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "5ae61ec75542995703ce8b12": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "5ab3d1335542992ade7c6eb8": {
+      "fully_connected": {
+        "utility": 0.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 0.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 0.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 0.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 0.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 0.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "5ae392b15542990afbd1e18a": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    }
+  }
+}

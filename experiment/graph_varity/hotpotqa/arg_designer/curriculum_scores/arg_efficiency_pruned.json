@@ -1,0 +1,753 @@
+[
+  {
+    "id": "5a778df055429949eeb29ef2",
+    "roles": [
+      "Mathematician",
+      "Critic",
+      "Critic"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5a7cab0355429935c91b528c",
+    "roles": [
+      "Historian",
+      "Historian",
+      "Critic",
+      "Critic",
+      "Mathematician",
+      "Doctor"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5ac01fa75542996f0d89cb29",
+    "roles": [
+      "Critic",
+      "Critic",
+      "Critic",
+      "Critic",
+      "Doctor"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5ac2476755429951e9e68520",
+    "roles": [
+      "Psychologist",
+      "Psychologist",
+      "Psychologist",
+      "Critic",
+      "Critic"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5a8762b15542996e4f3087bc",
+    "roles": [
+      "Historian",
+      "Psychologist",
+      "Psychologist",
+      "Critic",
+      "Mathematician",
+      "Critic"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "score": 0.0
+  },
+  {
+    "id": "5a864ac85542991e77181601",
+    "roles": [
+      "Critic",
+      "Critic",
+      "Historian",
+      "Critic",
+      "Critic",
+      "Critic"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5a891c6d554299669944a4b8",
+    "roles": [
+      "Psychologist",
+      "Psychologist",
+      "Critic",
+      "Knowlegable Expert",
+      "Critic",
+      "Doctor"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        5,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5ae0fbd5554299422ee9959b",
+    "roles": [
+      "Psychologist",
+      "Historian",
+      "Critic",
+      "Critic",
+      "Knowlegable Expert",
+      "Critic"
+    ],
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "score": 0.0
+  },
+  {
+    "id": "5a8f713d5542995b44242042",
+    "roles": [
+      "Critic",
+      "Critic",
+      "Critic",
+      "Doctor",
+      "Critic",
+      "Doctor"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5add2a7a5542992ae4cec4c5",
+    "roles": [
+      "Historian",
+      "Critic",
+      "Historian",
+      "Critic",
+      "Critic",
+      "Mathematician"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        0
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5a72cc685542991f9a20c59b",
+    "roles": [
+      "Historian",
+      "Critic",
+      "Historian",
+      "Critic"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5a8676025542994775f60773",
+    "roles": [
+      "Historian",
+      "Critic",
+      "Critic",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5abe07345542991f661060af",
+    "roles": [
+      "Mathematician",
+      "Mathematician",
+      "Critic"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "score": 0.0
+  },
+  {
+    "id": "5a78f4a255429974737f7921",
+    "roles": [
+      "Critic",
+      "Critic",
+      "Critic",
+      "Doctor",
+      "Psychologist",
+      "Critic"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5a88c94a5542993b751ca84f",
+    "roles": [
+      "Historian",
+      "Critic",
+      "Psychologist",
+      "Knowlegable Expert",
+      "Critic"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        4,
+        0
+      ]
+    ],
+    "score": 0.0
+  },
+  {
+    "id": "5ac1ad085542994ab5c67dcb",
+    "roles": [
+      "Critic",
+      "Critic",
+      "Critic",
+      "Critic",
+      "Critic",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5a8329995542990548d0b1b2",
+    "roles": [
+      "Critic",
+      "Critic",
+      "Psychologist",
+      "Critic",
+      "Critic",
+      "Critic"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5adcde0055429947343537b8",
+    "roles": [
+      "Mathematician",
+      "Psychologist",
+      "Critic",
+      "Critic",
+      "Critic",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "score": 0.0
+  },
+  {
+    "id": "5a77e9225542992a6e59dfed",
+    "roles": [
+      "Mathematician",
+      "Psychologist",
+      "Critic",
+      "Knowlegable Expert",
+      "Critic",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5ac3eb3b55429919431738b0",
+    "roles": [
+      "Historian",
+      "Critic",
+      "Historian",
+      "Historian",
+      "Doctor",
+      "Critic"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        4,
+        0
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5ac1c79f5542994ab5c67e15",
+    "roles": [
+      "Historian",
+      "Critic",
+      "Critic",
+      "Critic",
+      "Critic",
+      "Critic"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        5,
+        0
+      ]
+    ],
+    "score": 0.0
+  },
+  {
+    "id": "5a7a97265542995eb53be874",
+    "roles": [
+      "Psychologist",
+      "Psychologist",
+      "Critic",
+      "Critic",
+      "Critic",
+      "Critic"
+    ],
+    "edges": [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5ac42d2c5542997ea680ca1b",
+    "roles": [
+      "Critic",
+      "Critic",
+      "Psychologist",
+      "Critic",
+      "Doctor",
+      "Doctor"
+    ],
+    "edges": [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5abed8d35542997ec76fd380",
+    "roles": [
+      "Psychologist",
+      "Critic",
+      "Critic",
+      "Psychologist",
+      "Doctor",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        3
+      ]
+    ],
+    "score": 1.0
+  }
+]

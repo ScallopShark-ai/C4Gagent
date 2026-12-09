@@ -1,0 +1,1337 @@
+{
+  "config": {
+    "benchmark": "math500",
+    "seed": 20261208,
+    "train_ids": [
+      "train/intermediate_algebra/287.json",
+      "train/algebra/443.json",
+      "train/number_theory/94.json",
+      "train/algebra/1403.json",
+      "train/intermediate_algebra/602.json",
+      "train/precalculus/1169.json",
+      "train/number_theory/968.json",
+      "train/geometry/6076.json",
+      "train/geometry/113.json",
+      "train/algebra/24632.json"
+    ],
+    "training_digest": "83e35288081b57e9704a59b4f0553d0635ef446c5b92a23ef319cdcfecf91d87",
+    "roles": [
+      "MathSolver",
+      "ProblemDecomposer",
+      "CalculationChecker",
+      "ProgrammingExpert"
+    ],
+    "role_profiles": [
+      "You are a master of mathematics. Your task is to solve the given math word problem and provide a step-by-step solution. Focus on accuracy and clear explanation. You must output the final numerical answer in the format \\'####Answer: <number>\\'.",
+      "You are an expert at breaking down complex problems. Your role is to analyze the math word problem, identify the key variables, and outline the sequence of steps required to solve it. Do not solve the problem yourself, only provide the plan.",
+      "You are a meticulous calculation checker. You will be given a proposed solution to a math problem. Your job is to verify every calculation, step by step, and state whether the final answer is correct or not. Point out any specific errors you find.",
+      "You are a programming expert who solves math problems by writing simple Python code. You will be given a math word problem. Write a Python script that calculates the answer, and then execute it to get the final result. The final line of your response should be the numerical answer."
+    ],
+    "rounds": 1,
+    "model_requested": "claude-opus-4-8-v4-flash",
+    "topologies": {
+      "fully_connected": [
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "chain": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "star": [
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "random_0": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "random_1": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "random_2": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ]
+    },
+    "epochs": 10,
+    "batch_size": 16,
+    "diffusion_min_utility_inclusive": 0.0,
+    "edge_index_order": "release off-diagonal potential edges zipped with full row-major mask"
+  },
+  "trials": {
+    "train/algebra/443.json": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 12,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 7,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    "train/intermediate_algebra/287.json": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 12,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 7,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    "train/algebra/1403.json": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 12,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 7,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    "train/number_theory/94.json": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 12,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 7,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    "train/intermediate_algebra/602.json": {
+      "fully_connected": {
+        "utility": 0.0,
+        "cost": 12,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 0.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      "star": {
+        "utility": 0.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 0.0,
+        "cost": 7,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 0.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 0.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    "train/number_theory/968.json": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 12,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 7,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    "train/precalculus/1169.json": {
+      "fully_connected": {
+        "utility": 0.0,
+        "cost": 12,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 0.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      "star": {
+        "utility": 0.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 0.0,
+        "cost": 7,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 0.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 0.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    "train/geometry/6076.json": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 12,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 7,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    "train/geometry/113.json": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 12,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 7,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    "train/algebra/24632.json": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 12,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 7,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            0
+          ]
+        ]
+      }
+    }
+  }
+}

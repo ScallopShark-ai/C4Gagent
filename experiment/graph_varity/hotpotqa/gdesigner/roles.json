@@ -1,0 +1,20 @@
+{
+ "model": "claude-opus-4-8-v4-flash",
+ "roles": {
+  "a": "Knowlegable Expert",
+  "b": "Critic",
+  "c": "Mathematician",
+  "d": "Psychologist",
+  "e": "Historian"
+ },
+ "final": {
+  "role": "FinalRefer",
+  "code": "f"
+ },
+ "tools": {},
+ "tool_scope": "No separate tool configured. Distractor passages are supplied with the question.",
+ "benchmark": "hotpotqa",
+ "source": "E:\\zdhs_workbench\\LLM-agent\\baseline\\GDesigner",
+ "transfer": "MMLU role configuration; question and official distractor passages; answer EM",
+ "tool_bindings": []
+}

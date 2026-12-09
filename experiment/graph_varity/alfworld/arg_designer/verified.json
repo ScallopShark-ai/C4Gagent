@@ -1,0 +1,21 @@
+{
+ "method": "arg_designer",
+ "benchmark": "alfworld",
+ "heldout_graphs": 100,
+ "training_questions": 40,
+ "heldout_calls": 0,
+ "model_id": "claude-opus-4-8-v4-flash",
+ "training_calls": 18076,
+ "unlabelled_worker_shapes": 28,
+ "unique_role_codes": 99,
+ "checkpoints": {
+  "best_model.pth": "ab999c634c9adf2e704180e0ae906e44d6fd2800c59726f57d4f3573ba8b1b4f",
+  "ef_best_model.pth": "75af03da4e35c644c9f4dc160eacb2e3d1ff9c18de42b74248fd25ec0588e211"
+ },
+ "topology_sha256": "ed2f2fca672a2419f8a856bd34d3fddc3f072307e06d50eff5a6d75c3dc6eb17",
+ "training_episodes": 424,
+ "successful_training_episodes": 424,
+ "logged_training_environment_steps": 5608,
+ "training_episodes_replayed": 424,
+ "heldout_environment_steps": 0
+}

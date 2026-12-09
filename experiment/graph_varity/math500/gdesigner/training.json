@@ -1,0 +1,157 @@
+{
+ "history": [
+  {
+   "ids": [
+    "train/intermediate_algebra/287.json",
+    "train/algebra/443.json",
+    "train/number_theory/94.json",
+    "train/algebra/1403.json"
+   ],
+   "rewards": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "loss": 4.740328788757324
+  },
+  {
+   "ids": [
+    "train/intermediate_algebra/602.json",
+    "train/precalculus/1169.json",
+    "train/number_theory/968.json",
+    "train/geometry/6076.json"
+   ],
+   "rewards": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "loss": 2.53287410736084
+  },
+  {
+   "ids": [
+    "train/geometry/113.json",
+    "train/algebra/24632.json",
+    "train/number_theory/420.json",
+    "train/intermediate_algebra/144.json"
+   ],
+   "rewards": [
+    1.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "loss": 3.458704948425293
+  },
+  {
+   "ids": [
+    "train/counting_and_probability/261.json",
+    "train/number_theory/217.json",
+    "train/intermediate_algebra/383.json",
+    "train/intermediate_algebra/511.json"
+   ],
+   "rewards": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "loss": 5.807290077209473
+  },
+  {
+   "ids": [
+    "train/number_theory/199.json",
+    "train/precalculus/313.json",
+    "train/number_theory/7053.json",
+    "train/number_theory/724.json"
+   ],
+   "rewards": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "loss": 4.808168411254883
+  },
+  {
+   "ids": [
+    "train/number_theory/462.json",
+    "train/counting_and_probability/5103.json",
+    "train/intermediate_algebra/99.json",
+    "train/precalculus/556.json"
+   ],
+   "rewards": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "loss": 6.326088905334473
+  },
+  {
+   "ids": [
+    "train/intermediate_algebra/1302.json",
+    "train/precalculus/898.json",
+    "train/number_theory/1290.json",
+    "train/number_theory/617.json"
+   ],
+   "rewards": [
+    1.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "loss": 4.209160804748535
+  },
+  {
+   "ids": [
+    "train/geometry/723.json",
+    "train/geometry/6115.json",
+    "train/algebra/1853.json",
+    "train/algebra/1721.json"
+   ],
+   "rewards": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "loss": 5.984818935394287
+  },
+  {
+   "ids": [
+    "train/intermediate_algebra/375.json",
+    "train/algebra/920.json",
+    "train/intermediate_algebra/1841.json",
+    "train/algebra/2534.json"
+   ],
+   "rewards": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "loss": 4.99734354019165
+  },
+  {
+   "ids": [
+    "train/prealgebra/1672.json",
+    "train/geometry/275.json",
+    "train/algebra/2198.json",
+    "train/precalculus/155.json"
+   ],
+   "rewards": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "loss": 4.571835994720459
+  }
+ ],
+ "rounds": 1,
+ "protocol": "official GCN experiment, FullConnected, optimized_spatial",
+ "lr": 0.1
+}

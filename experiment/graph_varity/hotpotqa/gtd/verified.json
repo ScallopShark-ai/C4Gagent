@@ -1,0 +1,15 @@
+{
+ "method": "gtd",
+ "benchmark": "hotpotqa",
+ "heldout_graphs": 100,
+ "training_questions": 50,
+ "heldout_calls": 0,
+ "model_id": "claude-opus-4-8-v4-flash",
+ "training_calls": 1200,
+ "unlabelled_worker_shapes": 5,
+ "unique_role_codes": 10,
+ "checkpoints": {
+  "gtd_models.pt": "0edeea0779781fd51302f605eb2202ae6351758572015439179b97c9fd5aa154"
+ },
+ "topology_sha256": "da473f87cf3c72173a7cb3ee70520dccfdd65300edd43894ff1d4e07ec217436"
+}

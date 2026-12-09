@@ -1,0 +1,578 @@
+[
+  {
+    "id": "HumanEval/39",
+    "roles": [
+      "Test Analyst",
+      "Algorithm Designer",
+      "Test Analyst",
+      "Algorithm Designer"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/10",
+    "roles": [
+      "Test Analyst",
+      "Algorithm Designer",
+      "Test Analyst",
+      "Algorithm Designer"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/32",
+    "roles": [
+      "Test Analyst",
+      "Algorithm Designer",
+      "Test Analyst",
+      "Algorithm Designer"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "score": 0.0
+  },
+  {
+    "id": "HumanEval/6",
+    "roles": [
+      "Test Analyst",
+      "Algorithm Designer",
+      "Test Analyst",
+      "Algorithm Designer"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/15",
+    "roles": [
+      "Test Analyst",
+      "Algorithm Designer",
+      "Test Analyst",
+      "Algorithm Designer"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/14",
+    "roles": [
+      "Test Analyst",
+      "Algorithm Designer",
+      "Test Analyst",
+      "Algorithm Designer"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/22",
+    "roles": [
+      "Test Analyst",
+      "Algorithm Designer",
+      "Test Analyst",
+      "Algorithm Designer"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/33",
+    "roles": [
+      "Test Analyst",
+      "Algorithm Designer",
+      "Test Analyst",
+      "Algorithm Designer"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/5",
+    "roles": [
+      "Test Analyst",
+      "Algorithm Designer",
+      "Test Analyst",
+      "Algorithm Designer"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/9",
+    "roles": [
+      "Test Analyst",
+      "Algorithm Designer",
+      "Test Analyst",
+      "Algorithm Designer"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/25",
+    "roles": [
+      "Test Analyst",
+      "Algorithm Designer",
+      "Test Analyst",
+      "Algorithm Designer"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/30",
+    "roles": [
+      "Test Analyst",
+      "Algorithm Designer",
+      "Test Analyst",
+      "Algorithm Designer"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/16",
+    "roles": [
+      "Test Analyst",
+      "Algorithm Designer",
+      "Test Analyst",
+      "Algorithm Designer"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/31",
+    "roles": [
+      "Test Analyst",
+      "Algorithm Designer",
+      "Test Analyst",
+      "Algorithm Designer"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/11",
+    "roles": [
+      "Test Analyst",
+      "Algorithm Designer",
+      "Test Analyst",
+      "Algorithm Designer"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/7",
+    "roles": [
+      "Test Analyst",
+      "Algorithm Designer",
+      "Test Analyst",
+      "Algorithm Designer"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "score": 1.0
+  }
+]

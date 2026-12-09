@@ -1,0 +1,157 @@
+{
+ "history": [
+  {
+   "ids": [
+    "train/pick_cool_then_place_in_recep-Pan-None-StoveBurner-18/trial_T20190906_181154_262087",
+    "train/pick_and_place_simple-KeyChain-None-SideTable-330/trial_T20190908_132834_404830",
+    "train/pick_two_obj_and_place-AlarmClock-None-Shelf-316/trial_T20190909_010429_853588",
+    "train/look_at_obj_in_light-CD-None-DeskLamp-328/trial_T20190908_004526_651155"
+   ],
+   "rewards": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "loss": 9.363690376281738
+  },
+  {
+   "ids": [
+    "train/pick_cool_then_place_in_recep-Potato-None-DiningTable-19/trial_T20190908_010102_767060",
+    "train/pick_two_obj_and_place-SprayBottle-None-Toilet-422/trial_T20190908_164720_891084",
+    "train/pick_two_obj_and_place-Book-None-Bed-314/trial_T20190909_103936_240465",
+    "train/pick_clean_then_place_in_recep-Pan-None-CounterTop-13/trial_T20190908_113205_515477"
+   ],
+   "rewards": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "loss": 9.34445571899414
+  },
+  {
+   "ids": [
+    "train/pick_clean_then_place_in_recep-Fork-None-Drawer-11/trial_T20190907_145719_972520",
+    "train/pick_and_place_simple-Candle-None-Toilet-413/trial_T20190909_104039_809266",
+    "train/pick_heat_then_place_in_recep-Mug-None-CoffeeMachine-14/trial_T20190907_012116_449794",
+    "train/pick_cool_then_place_in_recep-Bowl-None-Shelf-5/trial_T20190907_170219_219243"
+   ],
+   "rewards": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "loss": 10.289833068847656
+  },
+  {
+   "ids": [
+    "train/pick_and_place_simple-SprayBottle-None-Toilet-418/trial_T20190906_190906_143249",
+    "train/pick_heat_then_place_in_recep-Egg-None-GarbageCan-11/trial_T20190908_220027_082582",
+    "train/pick_cool_then_place_in_recep-Plate-None-Shelf-1/trial_T20190908_224123_748784",
+    "train/pick_cool_then_place_in_recep-Pot-None-Shelf-1/trial_T20190906_235021_524522"
+   ],
+   "rewards": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "loss": 9.386865615844727
+  },
+  {
+   "ids": [
+    "train/pick_heat_then_place_in_recep-Egg-None-Fridge-4/trial_T20190908_220828_121076",
+    "train/pick_two_obj_and_place-Vase-None-DiningTable-227/trial_T20190910_073140_762310",
+    "train/pick_heat_then_place_in_recep-Potato-None-DiningTable-16/trial_T20190908_015247_818796",
+    "train/pick_heat_then_place_in_recep-Potato-None-SideTable-28/trial_T20190907_075944_387797"
+   ],
+   "rewards": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "loss": 8.477412223815918
+  },
+  {
+   "ids": [
+    "train/pick_heat_then_place_in_recep-Mug-None-CoffeeMachine-20/trial_T20190908_101106_990306",
+    "train/pick_and_place_simple-Watch-None-CoffeeTable-207/trial_T20190907_152215_435376",
+    "train/pick_heat_then_place_in_recep-Bread-None-DiningTable-15/trial_T20190907_030821_134146",
+    "train/pick_cool_then_place_in_recep-Bowl-None-Cabinet-18/trial_T20190908_031815_585714"
+   ],
+   "rewards": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "loss": 9.395796775817871
+  },
+  {
+   "ids": [
+    "train/pick_heat_then_place_in_recep-Egg-None-DiningTable-18/trial_T20190908_051238_005636",
+    "train/pick_heat_then_place_in_recep-Plate-None-Cabinet-1/trial_T20190908_070802_314312",
+    "train/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-409/trial_T20190908_025437_027878",
+    "train/pick_clean_then_place_in_recep-Pan-None-StoveBurner-20/trial_T20190908_113753_792173"
+   ],
+   "rewards": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "loss": 8.623526573181152
+  },
+  {
+   "ids": [
+    "train/look_at_obj_in_light-Pillow-None-DeskLamp-328/trial_T20190908_114608_138013",
+    "train/look_at_obj_in_light-Pillow-None-DeskLamp-301/trial_T20190908_012827_451848",
+    "train/pick_cool_then_place_in_recep-Plate-None-Shelf-1/trial_T20190908_012254_327150",
+    "train/pick_and_place_simple-RemoteControl-None-Dresser-217/trial_T20190909_053839_725206"
+   ],
+   "rewards": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "loss": 10.849446296691895
+  },
+  {
+   "ids": [
+    "train/pick_cool_then_place_in_recep-Lettuce-None-DiningTable-15/trial_T20190909_040902_085686",
+    "train/pick_and_place_simple-CellPhone-None-Safe-302/trial_T20190908_122723_141074",
+    "train/pick_two_obj_and_place-Cloth-None-Toilet-417/trial_T20190908_152417_880895",
+    "train/pick_clean_then_place_in_recep-Kettle-None-StoveBurner-2/trial_T20190908_093815_701270"
+   ],
+   "rewards": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "loss": 9.325328826904297
+  },
+  {
+   "ids": [
+    "train/pick_and_place_simple-Book-None-Sofa-229/trial_T20190907_042912_200377",
+    "train/pick_two_obj_and_place-ToiletPaper-None-Cabinet-414/trial_T20190909_090627_697588",
+    "train/pick_two_obj_and_place-Candle-None-Cabinet-406/trial_T20190908_165628_335781",
+    "train/look_at_obj_in_light-Statue-None-DeskLamp-319/trial_T20190907_035546_167548"
+   ],
+   "rewards": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "loss": 9.89968204498291
+  }
+ ],
+ "rounds": 1,
+ "protocol": "official GCN experiment, FullConnected, optimized_spatial",
+ "lr": 0.1
+}

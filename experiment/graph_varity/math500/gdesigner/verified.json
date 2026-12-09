@@ -1,0 +1,15 @@
+{
+ "method": "gdesigner",
+ "benchmark": "math500",
+ "heldout_graphs": 100,
+ "training_questions": 40,
+ "heldout_calls": 0,
+ "model_id": "claude-opus-4-8-v4-flash",
+ "training_calls": 200,
+ "unlabelled_worker_shapes": 26,
+ "unique_role_codes": 68,
+ "checkpoints": {
+  "gdesigner-release.pt": "b91a02da15b1941e72743b5fae1661fc78b6684300e5c081ae4e84a206024ebb"
+ },
+ "topology_sha256": "0387f9174e8bd78bb8fa17a34811a37bde57ebaa19ea058ac5238ff9afd11143"
+}

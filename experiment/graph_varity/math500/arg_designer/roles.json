@@ -1,0 +1,27 @@
+{
+ "model": "claude-opus-4-8-v4-flash",
+ "roles": {
+  "a": "Math Solver",
+  "b": "Mathematical Analyst",
+  "c": "Programming Expert",
+  "d": "Inspector"
+ },
+ "final": {
+  "role": "FinalRefer",
+  "code": "e"
+ },
+ "tools": {
+  "f": "Python execution"
+ },
+ "tool_scope": "The upstream math worker tests the literal spaced name 'Programming Expert' to run Python.",
+ "benchmark": "math500",
+ "source": "E:\\zdhs_workbench\\LLM-agent\\baseline\\ARG-Designer",
+ "transfer": null,
+ "tool_bindings": [
+  {
+   "caller": "c",
+   "tool": "f",
+   "condition": "always after this role"
+  }
+ ]
+}

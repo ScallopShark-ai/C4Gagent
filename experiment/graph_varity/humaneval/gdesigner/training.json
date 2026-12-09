@@ -1,0 +1,157 @@
+{
+ "history": [
+  {
+   "ids": [
+    "HumanEval/0",
+    "HumanEval/1",
+    "HumanEval/2",
+    "HumanEval/3"
+   ],
+   "rewards": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "loss": 18.570035934448242
+  },
+  {
+   "ids": [
+    "HumanEval/4",
+    "HumanEval/5",
+    "HumanEval/6",
+    "HumanEval/7"
+   ],
+   "rewards": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "loss": 17.56812286376953
+  },
+  {
+   "ids": [
+    "HumanEval/8",
+    "HumanEval/9",
+    "HumanEval/10",
+    "HumanEval/11"
+   ],
+   "rewards": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "loss": 19.42434310913086
+  },
+  {
+   "ids": [
+    "HumanEval/12",
+    "HumanEval/13",
+    "HumanEval/14",
+    "HumanEval/15"
+   ],
+   "rewards": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "loss": 16.66448974609375
+  },
+  {
+   "ids": [
+    "HumanEval/16",
+    "HumanEval/17",
+    "HumanEval/18",
+    "HumanEval/19"
+   ],
+   "rewards": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "loss": 17.619792938232422
+  },
+  {
+   "ids": [
+    "HumanEval/20",
+    "HumanEval/21",
+    "HumanEval/22",
+    "HumanEval/23"
+   ],
+   "rewards": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "loss": 17.704822540283203
+  },
+  {
+   "ids": [
+    "HumanEval/24",
+    "HumanEval/25",
+    "HumanEval/26",
+    "HumanEval/27"
+   ],
+   "rewards": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "loss": 15.73029613494873
+  },
+  {
+   "ids": [
+    "HumanEval/28",
+    "HumanEval/29",
+    "HumanEval/30",
+    "HumanEval/31"
+   ],
+   "rewards": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "loss": 18.196109771728516
+  },
+  {
+   "ids": [
+    "HumanEval/32",
+    "HumanEval/33",
+    "HumanEval/34",
+    "HumanEval/35"
+   ],
+   "rewards": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "loss": 17.82110023498535
+  },
+  {
+   "ids": [
+    "HumanEval/36",
+    "HumanEval/37",
+    "HumanEval/38",
+    "HumanEval/39"
+   ],
+   "rewards": [
+    1.0,
+    1.0,
+    0.0,
+    1.0
+   ],
+   "loss": 12.701495170593262
+  }
+ ],
+ "rounds": 2,
+ "protocol": "official GCN experiment, FullConnected, optimized_spatial",
+ "lr": 0.1
+}

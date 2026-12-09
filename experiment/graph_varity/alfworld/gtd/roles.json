@@ -1,0 +1,26 @@
+{
+ "model": "claude-opus-4-8-v4-flash",
+ "roles": {
+  "a": "Knowlegable Expert",
+  "b": "Critic",
+  "c": "Mathematician"
+ },
+ "final": {
+  "role": "FinalRefer",
+  "code": "d"
+ },
+ "tools": {
+  "e": "TextWorld step"
+ },
+ "tool_scope": "FinalRefer emits primitive commands. TextWorld returns the observation and terminal success; the same graph is reused at the next decision.",
+ "benchmark": "alfworld",
+ "source": "E:\\zdhs_workbench\\LLM-agent\\baseline\\GTD",
+ "transfer": "MMLU roles; fixed graph reused per decision; official TextWorld step, reward and horizon 50",
+ "tool_bindings": [
+  {
+   "caller": "d",
+   "tool": "e",
+   "condition": "each action decision"
+  }
+ ]
+}

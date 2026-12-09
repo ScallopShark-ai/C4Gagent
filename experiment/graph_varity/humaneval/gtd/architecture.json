@@ -1,0 +1,8 @@
+{
+ "release_protocol": "run_humaneval.sh",
+ "train_queries": 10,
+ "proxy_epochs": 10,
+ "diffusion_epochs": 10,
+ "reverse_steps": 50,
+ "candidates_per_step": 5
+}

@@ -1,0 +1,27 @@
+{
+ "model": "claude-opus-4-8-v4-flash",
+ "roles": {
+  "a": "Algorithm Designer",
+  "b": "Bug Fixer",
+  "c": "Programming Expert",
+  "d": "Test Analyst"
+ },
+ "final": {
+  "role": "FinalDirect",
+  "code": "nyi"
+ },
+ "tools": {
+  "e": "Python execution"
+ },
+ "tool_scope": "Python runs after each Programming Expert output; both the LLM text and its execution result reach successors.",
+ "benchmark": "humaneval",
+ "source": "E:\\zdhs_workbench\\LLM-agent\\baseline\\GTD",
+ "transfer": null,
+ "tool_bindings": [
+  {
+   "caller": "c",
+   "tool": "e",
+   "condition": "each Programming Expert call"
+  }
+ ]
+}

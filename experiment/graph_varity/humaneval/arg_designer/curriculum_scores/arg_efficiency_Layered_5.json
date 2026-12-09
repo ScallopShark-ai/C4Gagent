@@ -1,0 +1,890 @@
+[
+  {
+    "id": "HumanEval/23",
+    "roles": [
+      "Programming Expert",
+      "Algorithm Designer",
+      "Project Manager",
+      "Bug Fixer",
+      "Programming Expert"
+    ],
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/20",
+    "roles": [
+      "Programming Expert",
+      "Algorithm Designer",
+      "Project Manager",
+      "Bug Fixer",
+      "Programming Expert"
+    ],
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/21",
+    "roles": [
+      "Programming Expert",
+      "Algorithm Designer",
+      "Project Manager",
+      "Bug Fixer",
+      "Programming Expert"
+    ],
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/34",
+    "roles": [
+      "Programming Expert",
+      "Algorithm Designer",
+      "Project Manager",
+      "Bug Fixer",
+      "Programming Expert"
+    ],
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/27",
+    "roles": [
+      "Programming Expert",
+      "Algorithm Designer",
+      "Project Manager",
+      "Bug Fixer",
+      "Programming Expert"
+    ],
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/18",
+    "roles": [
+      "Programming Expert",
+      "Algorithm Designer",
+      "Project Manager",
+      "Bug Fixer",
+      "Programming Expert"
+    ],
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/13",
+    "roles": [
+      "Programming Expert",
+      "Algorithm Designer",
+      "Project Manager",
+      "Bug Fixer",
+      "Programming Expert"
+    ],
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/1",
+    "roles": [
+      "Programming Expert",
+      "Algorithm Designer",
+      "Project Manager",
+      "Bug Fixer",
+      "Programming Expert"
+    ],
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/12",
+    "roles": [
+      "Programming Expert",
+      "Algorithm Designer",
+      "Project Manager",
+      "Bug Fixer",
+      "Programming Expert"
+    ],
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/17",
+    "roles": [
+      "Programming Expert",
+      "Algorithm Designer",
+      "Project Manager",
+      "Bug Fixer",
+      "Programming Expert"
+    ],
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/35",
+    "roles": [
+      "Programming Expert",
+      "Algorithm Designer",
+      "Project Manager",
+      "Bug Fixer",
+      "Programming Expert"
+    ],
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/36",
+    "roles": [
+      "Programming Expert",
+      "Algorithm Designer",
+      "Project Manager",
+      "Bug Fixer",
+      "Programming Expert"
+    ],
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/37",
+    "roles": [
+      "Programming Expert",
+      "Algorithm Designer",
+      "Project Manager",
+      "Bug Fixer",
+      "Programming Expert"
+    ],
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/19",
+    "roles": [
+      "Programming Expert",
+      "Algorithm Designer",
+      "Project Manager",
+      "Bug Fixer",
+      "Programming Expert"
+    ],
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/4",
+    "roles": [
+      "Programming Expert",
+      "Algorithm Designer",
+      "Project Manager",
+      "Bug Fixer",
+      "Programming Expert"
+    ],
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/2",
+    "roles": [
+      "Programming Expert",
+      "Algorithm Designer",
+      "Project Manager",
+      "Bug Fixer",
+      "Programming Expert"
+    ],
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/26",
+    "roles": [
+      "Programming Expert",
+      "Algorithm Designer",
+      "Project Manager",
+      "Bug Fixer",
+      "Programming Expert"
+    ],
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/3",
+    "roles": [
+      "Programming Expert",
+      "Algorithm Designer",
+      "Project Manager",
+      "Bug Fixer",
+      "Programming Expert"
+    ],
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/28",
+    "roles": [
+      "Programming Expert",
+      "Algorithm Designer",
+      "Project Manager",
+      "Bug Fixer",
+      "Programming Expert"
+    ],
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/8",
+    "roles": [
+      "Programming Expert",
+      "Algorithm Designer",
+      "Project Manager",
+      "Bug Fixer",
+      "Programming Expert"
+    ],
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/29",
+    "roles": [
+      "Programming Expert",
+      "Algorithm Designer",
+      "Project Manager",
+      "Bug Fixer",
+      "Programming Expert"
+    ],
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/38",
+    "roles": [
+      "Programming Expert",
+      "Algorithm Designer",
+      "Project Manager",
+      "Bug Fixer",
+      "Programming Expert"
+    ],
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "score": 0.0
+  },
+  {
+    "id": "HumanEval/0",
+    "roles": [
+      "Programming Expert",
+      "Algorithm Designer",
+      "Project Manager",
+      "Bug Fixer",
+      "Programming Expert"
+    ],
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/24",
+    "roles": [
+      "Programming Expert",
+      "Algorithm Designer",
+      "Project Manager",
+      "Bug Fixer",
+      "Programming Expert"
+    ],
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "score": 1.0
+  }
+]

@@ -1,0 +1,35 @@
+{
+ "model": "claude-opus-4-8-v4-flash",
+ "roles": {
+  "a": "Project Manager",
+  "b": "Algorithm Designer",
+  "c": "Programming Expert",
+  "d": "Test Analyst",
+  "e": "Bug Fixer"
+ },
+ "final": {
+  "role": "FinalWriteCode",
+  "code": "f"
+ },
+ "tools": {
+  "g": "Prompt-example Python test (conditional)"
+ },
+ "tool_scope": "Internal example tests run on fenced code from a predecessor; held-out activations are unknown.",
+ "benchmark": "humaneval",
+ "source": "E:\\zdhs_workbench\\LLM-agent\\baseline\\ARG-Designer",
+ "transfer": null,
+ "tool_bindings": [
+  {
+   "callers": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f"
+   ],
+   "tool": "g",
+   "condition": "receives a Python-fenced upstream output"
+  }
+ ]
+}

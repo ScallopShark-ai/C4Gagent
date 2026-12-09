@@ -1,0 +1,19 @@
+{
+ "model": "claude-opus-4-8-v4-flash",
+ "roles": {
+  "a": "MathSolver",
+  "b": "ProblemDecomposer",
+  "c": "CalculationChecker",
+  "d": "ProgrammingExpert"
+ },
+ "final": {
+  "role": "FinalRefer",
+  "code": "e"
+ },
+ "tools": {},
+ "tool_scope": "The upstream math worker tests the literal spaced name 'Programming Expert' to run Python.",
+ "benchmark": "math500",
+ "source": "E:\\zdhs_workbench\\LLM-agent\\baseline\\GTD",
+ "transfer": null,
+ "tool_bindings": []
+}

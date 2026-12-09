@@ -1,0 +1,207 @@
+{
+ "cases": {
+  "humaneval/gdesigner": {
+   "method": "gdesigner",
+   "benchmark": "humaneval",
+   "heldout_graphs": 100,
+   "training_questions": 40,
+   "heldout_calls": 0,
+   "model_id": "claude-opus-4-8-v4-flash",
+   "training_calls": 246,
+   "unlabelled_worker_shapes": 77,
+   "unique_role_codes": 100,
+   "checkpoints": {
+    "gdesigner-release.pt": "eb9dd412b8778f7bf14a971d06b96e0915a22d61207248163bc8e8af3413b3bd"
+   },
+   "topology_sha256": "c8552b3823276e07eddb3c2694a4ac773fe3d46b76068ada2ea0ae0937c81871"
+  },
+  "humaneval/gtd": {
+   "method": "gtd",
+   "benchmark": "humaneval",
+   "heldout_graphs": 100,
+   "training_questions": 10,
+   "heldout_calls": 0,
+   "model_id": "claude-opus-4-8-v4-flash",
+   "training_calls": 240,
+   "unlabelled_worker_shapes": 25,
+   "unique_role_codes": 83,
+   "checkpoints": {
+    "gtd_models.pt": "9fa78a80b0fde443751040dde3776166a82b24d2b3fe7bc2c98f014aa35300dc"
+   },
+   "topology_sha256": "73568fbb67cd29b28306bd2086cacf3ffdfa904bc80d5e41b04a0ebacff6904e"
+  },
+  "humaneval/arg_designer": {
+   "method": "arg_designer",
+   "benchmark": "humaneval",
+   "heldout_graphs": 100,
+   "training_questions": 40,
+   "heldout_calls": 0,
+   "model_id": "claude-opus-4-8-v4-flash",
+   "training_calls": 1264,
+   "unlabelled_worker_shapes": 4,
+   "unique_role_codes": 38,
+   "checkpoints": {
+    "best_model.pth": "6afde44f834d3fbdecee5bc30fa61b9c69f613986a69dd0d4629323729fb59f3",
+    "ef_best_model.pth": "0b922a13bd90c3477c938d736c88cfcdd2b388af8a538db131de1cb762734dd1"
+   },
+   "topology_sha256": "cfdf161478c80de9a47d496b0949ad3b800dd5d15e5e238e55e22c4a7f90a1ec"
+  },
+  "hotpotqa/gdesigner": {
+   "method": "gdesigner",
+   "benchmark": "hotpotqa",
+   "heldout_graphs": 100,
+   "training_questions": 40,
+   "heldout_calls": 0,
+   "model_id": "claude-opus-4-8-v4-flash",
+   "training_calls": 240,
+   "unlabelled_worker_shapes": 80,
+   "unique_role_codes": 99,
+   "checkpoints": {
+    "gdesigner-release.pt": "3be949718c6035f35ad7700528ac14650c7d85b4d8df8babfe0edf90dae7466b"
+   },
+   "topology_sha256": "d6c18e1b6806d46c446d9d68efb2bacde8fd867380afcab327948c4b23347cd3"
+  },
+  "hotpotqa/gtd": {
+   "method": "gtd",
+   "benchmark": "hotpotqa",
+   "heldout_graphs": 100,
+   "training_questions": 50,
+   "heldout_calls": 0,
+   "model_id": "claude-opus-4-8-v4-flash",
+   "training_calls": 1200,
+   "unlabelled_worker_shapes": 5,
+   "unique_role_codes": 10,
+   "checkpoints": {
+    "gtd_models.pt": "0edeea0779781fd51302f605eb2202ae6351758572015439179b97c9fd5aa154"
+   },
+   "topology_sha256": "da473f87cf3c72173a7cb3ee70520dccfdd65300edd43894ff1d4e07ec217436"
+  },
+  "hotpotqa/arg_designer": {
+   "method": "arg_designer",
+   "benchmark": "hotpotqa",
+   "heldout_graphs": 100,
+   "training_questions": 40,
+   "heldout_calls": 0,
+   "model_id": "claude-opus-4-8-v4-flash",
+   "training_calls": 2355,
+   "unlabelled_worker_shapes": 28,
+   "unique_role_codes": 94,
+   "checkpoints": {
+    "best_model.pth": "838ca622df3893323d5c372cacd889c103e72453125d6f5d12a59d56bfccf547",
+    "ef_best_model.pth": "4a9cb7564f14621adae5ad3749e846dcadf0a76ae7a970b7cb2ef8a508df6769"
+   },
+   "topology_sha256": "f9d7a43d2a1904d278e109e5eff8303f644d234a406bce191c90b6798405b361"
+  },
+  "math500/gdesigner": {
+   "method": "gdesigner",
+   "benchmark": "math500",
+   "heldout_graphs": 100,
+   "training_questions": 40,
+   "heldout_calls": 0,
+   "model_id": "claude-opus-4-8-v4-flash",
+   "training_calls": 200,
+   "unlabelled_worker_shapes": 26,
+   "unique_role_codes": 68,
+   "checkpoints": {
+    "gdesigner-release.pt": "b91a02da15b1941e72743b5fae1661fc78b6684300e5c081ae4e84a206024ebb"
+   },
+   "topology_sha256": "0387f9174e8bd78bb8fa17a34811a37bde57ebaa19ea058ac5238ff9afd11143"
+  },
+  "math500/gtd": {
+   "method": "gtd",
+   "benchmark": "math500",
+   "heldout_graphs": 100,
+   "training_questions": 10,
+   "heldout_calls": 0,
+   "model_id": "claude-opus-4-8-v4-flash",
+   "training_calls": 300,
+   "unlabelled_worker_shapes": 25,
+   "unique_role_codes": 77,
+   "checkpoints": {
+    "gtd_models.pt": "ba01acee63683e82f929d771c125a10a30eeeb6a11c7bf96fde57f5866b21c4f"
+   },
+   "topology_sha256": "077796597aec54b836c2d1eb2820849d248bd44ce20f11440c681a520a021c20"
+  },
+  "math500/arg_designer": {
+   "method": "arg_designer",
+   "benchmark": "math500",
+   "heldout_graphs": 100,
+   "training_questions": 40,
+   "heldout_calls": 0,
+   "model_id": "claude-opus-4-8-v4-flash",
+   "training_calls": 953,
+   "unlabelled_worker_shapes": 3,
+   "unique_role_codes": 23,
+   "checkpoints": {
+    "best_model.pth": "edafd2681248d4ca6da540ad727c2be91f9d036386e902f48f761245daa245cf",
+    "ef_best_model.pth": "34c747334c5177bb7d6d415e66219dba63d114863af54c9e6bb5491f1326fa90"
+   },
+   "topology_sha256": "f616c0d3b47acb2c89aec3e60b0491e718014a9ecb33616ea9272f6d82f90ea2"
+  },
+  "alfworld/gdesigner": {
+   "method": "gdesigner",
+   "benchmark": "alfworld",
+   "heldout_graphs": 100,
+   "training_questions": 40,
+   "heldout_calls": 0,
+   "model_id": "claude-opus-4-8-v4-flash",
+   "training_calls": 1890,
+   "unlabelled_worker_shapes": 78,
+   "unique_role_codes": 100,
+   "checkpoints": {
+    "gdesigner-release.pt": "c3a1489dae38b81e550311af3bfcadc1ecd0ea87373929c3c9be8870e072cf58"
+   },
+   "topology_sha256": "aa348215dc3ac3bb9a934c65f8660c51088302574c0c71e1a21ad342012a9e1e",
+   "training_episodes": 40,
+   "successful_training_episodes": 40,
+   "logged_training_environment_steps": 498,
+   "training_episodes_replayed": 40,
+   "heldout_environment_steps": 0
+  },
+  "alfworld/gtd": {
+   "method": "gtd",
+   "benchmark": "alfworld",
+   "heldout_graphs": 100,
+   "training_questions": 50,
+   "heldout_calls": 0,
+   "model_id": "claude-opus-4-8-v4-flash",
+   "training_calls": 9600,
+   "unlabelled_worker_shapes": 6,
+   "unique_role_codes": 11,
+   "checkpoints": {
+    "gtd_models.pt": "7812005b86bae4c0953102967887c1946aca50314b46080f954d8c576ec76af8"
+   },
+   "topology_sha256": "5aa9e126b36c7686fa61ab2e5ffa8b0aebfd0b7aa9645ec0a1d3462676abaf01",
+   "training_episodes": 300,
+   "successful_training_episodes": 300,
+   "logged_training_environment_steps": 4059,
+   "training_episodes_replayed": 300,
+   "heldout_environment_steps": 0
+  },
+  "alfworld/arg_designer": {
+   "method": "arg_designer",
+   "benchmark": "alfworld",
+   "heldout_graphs": 100,
+   "training_questions": 40,
+   "heldout_calls": 0,
+   "model_id": "claude-opus-4-8-v4-flash",
+   "training_calls": 18076,
+   "unlabelled_worker_shapes": 28,
+   "unique_role_codes": 99,
+   "checkpoints": {
+    "best_model.pth": "ab999c634c9adf2e704180e0ae906e44d6fd2800c59726f57d4f3573ba8b1b4f",
+    "ef_best_model.pth": "75af03da4e35c644c9f4dc160eacb2e3d1ff9c18de42b74248fd25ec0588e211"
+   },
+   "topology_sha256": "ed2f2fca672a2419f8a856bd34d3fddc3f072307e06d50eff5a6d75c3dc6eb17",
+   "training_episodes": 424,
+   "successful_training_episodes": 424,
+   "logged_training_environment_steps": 5608,
+   "training_episodes_replayed": 424,
+   "heldout_environment_steps": 0
+  }
+ },
+ "unique_questions": 400,
+ "topologies": 1200,
+ "aligned_comparison_diagrams": 400,
+ "heldout_execution_calls": 0
+}

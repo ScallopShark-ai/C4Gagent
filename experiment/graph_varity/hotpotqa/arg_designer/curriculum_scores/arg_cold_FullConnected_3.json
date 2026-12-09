@@ -1,0 +1,370 @@
+[
+  {
+    "id": "5ac52eaf5542994611c8b3fc",
+    "roles": [
+      "Psychologist",
+      "Historian",
+      "Psychologist"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5a83b9f1554299334474607a",
+    "roles": [
+      "Psychologist",
+      "Historian",
+      "Psychologist"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5ab9599f5542996be2020498",
+    "roles": [
+      "Psychologist",
+      "Historian",
+      "Psychologist"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5a8d913c5542994ba4e3dcab",
+    "roles": [
+      "Psychologist",
+      "Historian",
+      "Psychologist"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5ae408f855429970de88d892",
+    "roles": [
+      "Psychologist",
+      "Historian",
+      "Psychologist"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5a7d07bd554299683c1c640d",
+    "roles": [
+      "Psychologist",
+      "Historian",
+      "Psychologist"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 0.0
+  },
+  {
+    "id": "5ae829a35542997ec2727737",
+    "roles": [
+      "Psychologist",
+      "Historian",
+      "Psychologist"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 0.0
+  },
+  {
+    "id": "5a773da555429972597f14c5",
+    "roles": [
+      "Psychologist",
+      "Historian",
+      "Psychologist"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5a759b7e5542992db947368c",
+    "roles": [
+      "Psychologist",
+      "Historian",
+      "Psychologist"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5adccab755429947343537a2",
+    "roles": [
+      "Psychologist",
+      "Historian",
+      "Psychologist"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5a7e14865542997cc2c4751c",
+    "roles": [
+      "Psychologist",
+      "Historian",
+      "Psychologist"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5ae11d7955429901ffe4ad9f",
+    "roles": [
+      "Psychologist",
+      "Historian",
+      "Psychologist"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 0.0
+  },
+  {
+    "id": "5a8464035542990548d0b2a6",
+    "roles": [
+      "Psychologist",
+      "Historian",
+      "Psychologist"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5a7a329b5542996c55b2dd3a",
+    "roles": [
+      "Psychologist",
+      "Historian",
+      "Psychologist"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5abfa1dc5542993fe9a41e16",
+    "roles": [
+      "Psychologist",
+      "Historian",
+      "Psychologist"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5abbead2554299114383a098",
+    "roles": [
+      "Psychologist",
+      "Historian",
+      "Psychologist"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  }
+]

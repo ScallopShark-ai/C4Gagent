@@ -1,0 +1,578 @@
+[
+  {
+    "id": "train/intermediate_algebra/511.json",
+    "roles": [
+      "Programming Expert",
+      "Programming Expert",
+      "Programming Expert",
+      "Programming Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "train/number_theory/217.json",
+    "roles": [
+      "Programming Expert",
+      "Programming Expert",
+      "Programming Expert",
+      "Programming Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "train/algebra/1403.json",
+    "roles": [
+      "Programming Expert",
+      "Programming Expert",
+      "Programming Expert",
+      "Programming Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "train/intermediate_algebra/287.json",
+    "roles": [
+      "Programming Expert",
+      "Programming Expert",
+      "Programming Expert",
+      "Programming Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "train/algebra/24632.json",
+    "roles": [
+      "Programming Expert",
+      "Programming Expert",
+      "Programming Expert",
+      "Programming Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "train/algebra/2534.json",
+    "roles": [
+      "Programming Expert",
+      "Programming Expert",
+      "Programming Expert",
+      "Programming Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "train/intermediate_algebra/602.json",
+    "roles": [
+      "Programming Expert",
+      "Programming Expert",
+      "Programming Expert",
+      "Programming Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "train/intermediate_algebra/1302.json",
+    "roles": [
+      "Programming Expert",
+      "Programming Expert",
+      "Programming Expert",
+      "Programming Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "train/counting_and_probability/5103.json",
+    "roles": [
+      "Programming Expert",
+      "Programming Expert",
+      "Programming Expert",
+      "Programming Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "train/algebra/2198.json",
+    "roles": [
+      "Programming Expert",
+      "Programming Expert",
+      "Programming Expert",
+      "Programming Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "train/precalculus/155.json",
+    "roles": [
+      "Programming Expert",
+      "Programming Expert",
+      "Programming Expert",
+      "Programming Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "train/precalculus/1169.json",
+    "roles": [
+      "Programming Expert",
+      "Programming Expert",
+      "Programming Expert",
+      "Programming Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "score": 0.0
+  },
+  {
+    "id": "train/precalculus/898.json",
+    "roles": [
+      "Programming Expert",
+      "Programming Expert",
+      "Programming Expert",
+      "Programming Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "score": 0.0
+  },
+  {
+    "id": "train/precalculus/313.json",
+    "roles": [
+      "Programming Expert",
+      "Programming Expert",
+      "Programming Expert",
+      "Programming Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "train/algebra/920.json",
+    "roles": [
+      "Programming Expert",
+      "Programming Expert",
+      "Programming Expert",
+      "Programming Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "train/number_theory/968.json",
+    "roles": [
+      "Programming Expert",
+      "Programming Expert",
+      "Programming Expert",
+      "Programming Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "score": 1.0
+  }
+]

@@ -1,0 +1,15 @@
+{
+ "method": "gtd",
+ "benchmark": "humaneval",
+ "heldout_graphs": 100,
+ "training_questions": 10,
+ "heldout_calls": 0,
+ "model_id": "claude-opus-4-8-v4-flash",
+ "training_calls": 240,
+ "unlabelled_worker_shapes": 25,
+ "unique_role_codes": 83,
+ "checkpoints": {
+  "gtd_models.pt": "9fa78a80b0fde443751040dde3776166a82b24d2b3fe7bc2c98f014aa35300dc"
+ },
+ "topology_sha256": "73568fbb67cd29b28306bd2086cacf3ffdfa904bc80d5e41b04a0ebacff6904e"
+}

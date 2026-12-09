@@ -1,0 +1,850 @@
+[
+  {
+    "id": "HumanEval/39",
+    "roles": [
+      "Project Manager",
+      "Algorithm Designer",
+      "Project Manager",
+      "Algorithm Designer",
+      "Bug Fixer"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/10",
+    "roles": [
+      "Project Manager",
+      "Algorithm Designer",
+      "Project Manager",
+      "Algorithm Designer",
+      "Bug Fixer"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/32",
+    "roles": [
+      "Project Manager",
+      "Algorithm Designer",
+      "Project Manager",
+      "Algorithm Designer",
+      "Bug Fixer"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/6",
+    "roles": [
+      "Project Manager",
+      "Algorithm Designer",
+      "Project Manager",
+      "Algorithm Designer",
+      "Bug Fixer"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/15",
+    "roles": [
+      "Project Manager",
+      "Algorithm Designer",
+      "Project Manager",
+      "Algorithm Designer",
+      "Bug Fixer"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/14",
+    "roles": [
+      "Project Manager",
+      "Algorithm Designer",
+      "Project Manager",
+      "Algorithm Designer",
+      "Bug Fixer"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/22",
+    "roles": [
+      "Project Manager",
+      "Algorithm Designer",
+      "Project Manager",
+      "Algorithm Designer",
+      "Bug Fixer"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/33",
+    "roles": [
+      "Project Manager",
+      "Algorithm Designer",
+      "Project Manager",
+      "Algorithm Designer",
+      "Bug Fixer"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/5",
+    "roles": [
+      "Project Manager",
+      "Algorithm Designer",
+      "Project Manager",
+      "Algorithm Designer",
+      "Bug Fixer"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/9",
+    "roles": [
+      "Project Manager",
+      "Algorithm Designer",
+      "Project Manager",
+      "Algorithm Designer",
+      "Bug Fixer"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/25",
+    "roles": [
+      "Project Manager",
+      "Algorithm Designer",
+      "Project Manager",
+      "Algorithm Designer",
+      "Bug Fixer"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/30",
+    "roles": [
+      "Project Manager",
+      "Algorithm Designer",
+      "Project Manager",
+      "Algorithm Designer",
+      "Bug Fixer"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/16",
+    "roles": [
+      "Project Manager",
+      "Algorithm Designer",
+      "Project Manager",
+      "Algorithm Designer",
+      "Bug Fixer"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/31",
+    "roles": [
+      "Project Manager",
+      "Algorithm Designer",
+      "Project Manager",
+      "Algorithm Designer",
+      "Bug Fixer"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/11",
+    "roles": [
+      "Project Manager",
+      "Algorithm Designer",
+      "Project Manager",
+      "Algorithm Designer",
+      "Bug Fixer"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/7",
+    "roles": [
+      "Project Manager",
+      "Algorithm Designer",
+      "Project Manager",
+      "Algorithm Designer",
+      "Bug Fixer"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "score": 1.0
+  }
+]

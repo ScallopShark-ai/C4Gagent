@@ -1,0 +1,8 @@
+{
+ "release_protocol": "run_mmlu.py",
+ "train_queries": 50,
+ "proxy_epochs": 10,
+ "diffusion_epochs": 10,
+ "reverse_steps": 1000,
+ "candidates_per_step": 10
+}

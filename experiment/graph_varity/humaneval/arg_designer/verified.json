@@ -1,0 +1,16 @@
+{
+ "method": "arg_designer",
+ "benchmark": "humaneval",
+ "heldout_graphs": 100,
+ "training_questions": 40,
+ "heldout_calls": 0,
+ "model_id": "claude-opus-4-8-v4-flash",
+ "training_calls": 1264,
+ "unlabelled_worker_shapes": 4,
+ "unique_role_codes": 38,
+ "checkpoints": {
+  "best_model.pth": "6afde44f834d3fbdecee5bc30fa61b9c69f613986a69dd0d4629323729fb59f3",
+  "ef_best_model.pth": "0b922a13bd90c3477c938d736c88cfcdd2b388af8a538db131de1cb762734dd1"
+ },
+ "topology_sha256": "cfdf161478c80de9a47d496b0949ad3b800dd5d15e5e238e55e22c4a7f90a1ec"
+}

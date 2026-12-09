@@ -1,0 +1,458 @@
+[
+  {
+    "id": "5a778df055429949eeb29ef2",
+    "roles": [
+      "Critic",
+      "Critic",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5a7cab0355429935c91b528c",
+    "roles": [
+      "Critic",
+      "Critic",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5ac01fa75542996f0d89cb29",
+    "roles": [
+      "Critic",
+      "Critic",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5ac2476755429951e9e68520",
+    "roles": [
+      "Critic",
+      "Critic",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "score": 0.0
+  },
+  {
+    "id": "5a8762b15542996e4f3087bc",
+    "roles": [
+      "Critic",
+      "Critic",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "score": 0.0
+  },
+  {
+    "id": "5a864ac85542991e77181601",
+    "roles": [
+      "Critic",
+      "Critic",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5a891c6d554299669944a4b8",
+    "roles": [
+      "Critic",
+      "Critic",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5ae0fbd5554299422ee9959b",
+    "roles": [
+      "Critic",
+      "Critic",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "score": 0.0
+  },
+  {
+    "id": "5a8f713d5542995b44242042",
+    "roles": [
+      "Critic",
+      "Critic",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "score": 0.0
+  },
+  {
+    "id": "5add2a7a5542992ae4cec4c5",
+    "roles": [
+      "Critic",
+      "Critic",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5a72cc685542991f9a20c59b",
+    "roles": [
+      "Critic",
+      "Critic",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5a8676025542994775f60773",
+    "roles": [
+      "Critic",
+      "Critic",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5abe07345542991f661060af",
+    "roles": [
+      "Critic",
+      "Critic",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "score": 0.0
+  },
+  {
+    "id": "5a78f4a255429974737f7921",
+    "roles": [
+      "Critic",
+      "Critic",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5a88c94a5542993b751ca84f",
+    "roles": [
+      "Critic",
+      "Critic",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5ac1ad085542994ab5c67dcb",
+    "roles": [
+      "Critic",
+      "Critic",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5a8329995542990548d0b1b2",
+    "roles": [
+      "Critic",
+      "Critic",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5adcde0055429947343537b8",
+    "roles": [
+      "Critic",
+      "Critic",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "score": 0.0
+  },
+  {
+    "id": "5a77e9225542992a6e59dfed",
+    "roles": [
+      "Critic",
+      "Critic",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5ac3eb3b55429919431738b0",
+    "roles": [
+      "Critic",
+      "Critic",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5ac1c79f5542994ab5c67e15",
+    "roles": [
+      "Critic",
+      "Critic",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "score": 0.0
+  },
+  {
+    "id": "5a7a97265542995eb53be874",
+    "roles": [
+      "Critic",
+      "Critic",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5ac42d2c5542997ea680ca1b",
+    "roles": [
+      "Critic",
+      "Critic",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5abed8d35542997ec76fd380",
+    "roles": [
+      "Critic",
+      "Critic",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "score": 1.0
+  }
+]

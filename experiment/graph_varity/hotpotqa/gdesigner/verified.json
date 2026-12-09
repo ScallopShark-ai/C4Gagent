@@ -1,0 +1,15 @@
+{
+ "method": "gdesigner",
+ "benchmark": "hotpotqa",
+ "heldout_graphs": 100,
+ "training_questions": 40,
+ "heldout_calls": 0,
+ "model_id": "claude-opus-4-8-v4-flash",
+ "training_calls": 240,
+ "unlabelled_worker_shapes": 80,
+ "unique_role_codes": 99,
+ "checkpoints": {
+  "gdesigner-release.pt": "3be949718c6035f35ad7700528ac14650c7d85b4d8df8babfe0edf90dae7466b"
+ },
+ "topology_sha256": "d6c18e1b6806d46c446d9d68efb2bacde8fd867380afcab327948c4b23347cd3"
+}

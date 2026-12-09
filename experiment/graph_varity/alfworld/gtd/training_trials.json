@@ -1,0 +1,4281 @@
+{
+  "config": {
+    "benchmark": "alfworld",
+    "seed": 20261208,
+    "train_ids": [
+      "train/pick_cool_then_place_in_recep-Pan-None-StoveBurner-18/trial_T20190906_181154_262087",
+      "train/pick_and_place_simple-KeyChain-None-SideTable-330/trial_T20190908_132834_404830",
+      "train/pick_two_obj_and_place-AlarmClock-None-Shelf-316/trial_T20190909_010429_853588",
+      "train/look_at_obj_in_light-CD-None-DeskLamp-328/trial_T20190908_004526_651155",
+      "train/pick_cool_then_place_in_recep-Potato-None-DiningTable-19/trial_T20190908_010102_767060",
+      "train/pick_two_obj_and_place-SprayBottle-None-Toilet-422/trial_T20190908_164720_891084",
+      "train/pick_two_obj_and_place-Book-None-Bed-314/trial_T20190909_103936_240465",
+      "train/pick_clean_then_place_in_recep-Pan-None-CounterTop-13/trial_T20190908_113205_515477",
+      "train/pick_clean_then_place_in_recep-Fork-None-Drawer-11/trial_T20190907_145719_972520",
+      "train/pick_and_place_simple-Candle-None-Toilet-413/trial_T20190909_104039_809266",
+      "train/pick_heat_then_place_in_recep-Mug-None-CoffeeMachine-14/trial_T20190907_012116_449794",
+      "train/pick_cool_then_place_in_recep-Bowl-None-Shelf-5/trial_T20190907_170219_219243",
+      "train/pick_and_place_simple-SprayBottle-None-Toilet-418/trial_T20190906_190906_143249",
+      "train/pick_heat_then_place_in_recep-Egg-None-GarbageCan-11/trial_T20190908_220027_082582",
+      "train/pick_cool_then_place_in_recep-Plate-None-Shelf-1/trial_T20190908_224123_748784",
+      "train/pick_cool_then_place_in_recep-Pot-None-Shelf-1/trial_T20190906_235021_524522",
+      "train/pick_heat_then_place_in_recep-Egg-None-Fridge-4/trial_T20190908_220828_121076",
+      "train/pick_two_obj_and_place-Vase-None-DiningTable-227/trial_T20190910_073140_762310",
+      "train/pick_heat_then_place_in_recep-Potato-None-DiningTable-16/trial_T20190908_015247_818796",
+      "train/pick_heat_then_place_in_recep-Potato-None-SideTable-28/trial_T20190907_075944_387797",
+      "train/pick_heat_then_place_in_recep-Mug-None-CoffeeMachine-20/trial_T20190908_101106_990306",
+      "train/pick_and_place_simple-Watch-None-CoffeeTable-207/trial_T20190907_152215_435376",
+      "train/pick_heat_then_place_in_recep-Bread-None-DiningTable-15/trial_T20190907_030821_134146",
+      "train/pick_cool_then_place_in_recep-Bowl-None-Cabinet-18/trial_T20190908_031815_585714",
+      "train/pick_heat_then_place_in_recep-Egg-None-DiningTable-18/trial_T20190908_051238_005636",
+      "train/pick_heat_then_place_in_recep-Plate-None-Cabinet-1/trial_T20190908_070802_314312",
+      "train/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-409/trial_T20190908_025437_027878",
+      "train/pick_clean_then_place_in_recep-Pan-None-StoveBurner-20/trial_T20190908_113753_792173",
+      "train/look_at_obj_in_light-Pillow-None-DeskLamp-328/trial_T20190908_114608_138013",
+      "train/look_at_obj_in_light-Pillow-None-DeskLamp-301/trial_T20190908_012827_451848",
+      "train/pick_cool_then_place_in_recep-Plate-None-Shelf-1/trial_T20190908_012254_327150",
+      "train/pick_and_place_simple-RemoteControl-None-Dresser-217/trial_T20190909_053839_725206",
+      "train/pick_cool_then_place_in_recep-Lettuce-None-DiningTable-15/trial_T20190909_040902_085686",
+      "train/pick_and_place_simple-CellPhone-None-Safe-302/trial_T20190908_122723_141074",
+      "train/pick_two_obj_and_place-Cloth-None-Toilet-417/trial_T20190908_152417_880895",
+      "train/pick_clean_then_place_in_recep-Kettle-None-StoveBurner-2/trial_T20190908_093815_701270",
+      "train/pick_and_place_simple-Book-None-Sofa-229/trial_T20190907_042912_200377",
+      "train/pick_two_obj_and_place-ToiletPaper-None-Cabinet-414/trial_T20190909_090627_697588",
+      "train/pick_two_obj_and_place-Candle-None-Cabinet-406/trial_T20190908_165628_335781",
+      "train/look_at_obj_in_light-Statue-None-DeskLamp-319/trial_T20190907_035546_167548",
+      "train/pick_cool_then_place_in_recep-Bowl-None-Microwave-7/trial_T20190908_231310_981246",
+      "train/pick_two_obj_and_place-Pencil-None-Desk-327/trial_T20190911_224632_531947",
+      "train/pick_clean_then_place_in_recep-Fork-None-Drawer-25/trial_T20190909_153001_245932",
+      "train/pick_two_obj_and_place-CellPhone-None-Dresser-330/trial_T20190909_060750_241366",
+      "train/pick_heat_then_place_in_recep-Tomato-None-CounterTop-26/trial_T20190907_005501_395392",
+      "train/pick_and_place_simple-Kettle-None-Cabinet-18/trial_T20190918_172244_129893",
+      "train/look_at_obj_in_light-Pillow-None-DeskLamp-205/trial_T20190909_014933_134232",
+      "train/pick_and_place_simple-Laptop-None-SideTable-221/trial_T20190908_110822_445245",
+      "train/look_at_obj_in_light-CD-None-DeskLamp-319/trial_T20190909_123058_970211",
+      "train/pick_and_place_simple-Laptop-None-Desk-306/trial_T20190909_074933_198388"
+    ],
+    "training_digest": "d3643e0ce6b5cad89343004f2e0c9674ef05e8785c4d2db30cfe04c2650094a4",
+    "roles": [
+      "Knowlegable Expert",
+      "Critic",
+      "Mathematician"
+    ],
+    "role_profiles": [
+      "\nYou are a knowlegable expert in question answering.\nPlease give several key entities that need to be searched in wikipedia to solve the problem, for example: catfish effect, broken window effect, Shakespeare.\nIf there is no entity in the question that needs to be searched in Wikipedia, you don't have to provide it\n",
+      "\nYou are an excellent critic.\nPlease point out potential issues in other agent's analysis point by point.\n",
+      "\nYou are a mathematician who is good at math games, arithmetic calculation, and long-term planning.\n"
+    ],
+    "rounds": 1,
+    "model_requested": "claude-opus-4-8-v4-flash",
+    "topologies": {
+      "fully_connected": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "chain": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "star": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "random_0": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "random_1": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "random_2": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ]
+    },
+    "epochs": 10,
+    "batch_size": 16,
+    "diffusion_min_utility_inclusive": 0.0,
+    "edge_index_order": "release off-diagonal potential edges zipped with full row-major mask"
+  },
+  "trials": {
+    "train/look_at_obj_in_light-CD-None-DeskLamp-328/trial_T20190908_004526_651155": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "train/pick_cool_then_place_in_recep-Potato-None-DiningTable-19/trial_T20190908_010102_767060": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "train/pick_two_obj_and_place-AlarmClock-None-Shelf-316/trial_T20190909_010429_853588": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "train/pick_two_obj_and_place-Book-None-Bed-314/trial_T20190909_103936_240465": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "train/pick_two_obj_and_place-SprayBottle-None-Toilet-422/trial_T20190908_164720_891084": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "train/pick_clean_then_place_in_recep-Fork-None-Drawer-11/trial_T20190907_145719_972520": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "train/pick_and_place_simple-Candle-None-Toilet-413/trial_T20190909_104039_809266": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "train/pick_heat_then_place_in_recep-Mug-None-CoffeeMachine-14/trial_T20190907_012116_449794": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "train/pick_clean_then_place_in_recep-Pan-None-CounterTop-13/trial_T20190908_113205_515477": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "train/pick_and_place_simple-SprayBottle-None-Toilet-418/trial_T20190906_190906_143249": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "train/pick_heat_then_place_in_recep-Egg-None-GarbageCan-11/trial_T20190908_220027_082582": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "train/pick_cool_then_place_in_recep-Plate-None-Shelf-1/trial_T20190908_224123_748784": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "train/pick_cool_then_place_in_recep-Bowl-None-Shelf-5/trial_T20190907_170219_219243": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "train/pick_cool_then_place_in_recep-Pan-None-StoveBurner-18/trial_T20190906_181154_262087": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "train/pick_heat_then_place_in_recep-Egg-None-Fridge-4/trial_T20190908_220828_121076": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "train/pick_and_place_simple-KeyChain-None-SideTable-330/trial_T20190908_132834_404830": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "train/pick_two_obj_and_place-Vase-None-DiningTable-227/trial_T20190910_073140_762310": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "train/pick_heat_then_place_in_recep-Potato-None-DiningTable-16/trial_T20190908_015247_818796": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "train/pick_heat_then_place_in_recep-Potato-None-SideTable-28/trial_T20190907_075944_387797": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "train/pick_heat_then_place_in_recep-Mug-None-CoffeeMachine-20/trial_T20190908_101106_990306": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "train/pick_heat_then_place_in_recep-Bread-None-DiningTable-15/trial_T20190907_030821_134146": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "train/pick_cool_then_place_in_recep-Pot-None-Shelf-1/trial_T20190906_235021_524522": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "train/pick_cool_then_place_in_recep-Bowl-None-Cabinet-18/trial_T20190908_031815_585714": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "train/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-409/trial_T20190908_025437_027878": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "train/pick_heat_then_place_in_recep-Plate-None-Cabinet-1/trial_T20190908_070802_314312": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "train/look_at_obj_in_light-Pillow-None-DeskLamp-328/trial_T20190908_114608_138013": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "train/pick_heat_then_place_in_recep-Egg-None-DiningTable-18/trial_T20190908_051238_005636": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "train/pick_and_place_simple-Watch-None-CoffeeTable-207/trial_T20190907_152215_435376": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "train/look_at_obj_in_light-Pillow-None-DeskLamp-301/trial_T20190908_012827_451848": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "train/pick_cool_then_place_in_recep-Plate-None-Shelf-1/trial_T20190908_012254_327150": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "train/pick_and_place_simple-RemoteControl-None-Dresser-217/trial_T20190909_053839_725206": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "train/pick_two_obj_and_place-Cloth-None-Toilet-417/trial_T20190908_152417_880895": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "train/pick_clean_then_place_in_recep-Pan-None-StoveBurner-20/trial_T20190908_113753_792173": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "train/pick_and_place_simple-CellPhone-None-Safe-302/trial_T20190908_122723_141074": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "train/pick_and_place_simple-Book-None-Sofa-229/trial_T20190907_042912_200377": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "train/pick_clean_then_place_in_recep-Kettle-None-StoveBurner-2/trial_T20190908_093815_701270": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "train/pick_cool_then_place_in_recep-Lettuce-None-DiningTable-15/trial_T20190909_040902_085686": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "train/pick_two_obj_and_place-Candle-None-Cabinet-406/trial_T20190908_165628_335781": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "train/pick_two_obj_and_place-ToiletPaper-None-Cabinet-414/trial_T20190909_090627_697588": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "train/pick_cool_then_place_in_recep-Bowl-None-Microwave-7/trial_T20190908_231310_981246": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "train/pick_clean_then_place_in_recep-Fork-None-Drawer-25/trial_T20190909_153001_245932": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "train/look_at_obj_in_light-Statue-None-DeskLamp-319/trial_T20190907_035546_167548": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "train/pick_two_obj_and_place-Pencil-None-Desk-327/trial_T20190911_224632_531947": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "train/pick_heat_then_place_in_recep-Tomato-None-CounterTop-26/trial_T20190907_005501_395392": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "train/pick_and_place_simple-Laptop-None-SideTable-221/trial_T20190908_110822_445245": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "train/look_at_obj_in_light-CD-None-DeskLamp-319/trial_T20190909_123058_970211": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "train/look_at_obj_in_light-Pillow-None-DeskLamp-205/trial_T20190909_014933_134232": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "train/pick_two_obj_and_place-CellPhone-None-Dresser-330/trial_T20190909_060750_241366": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "train/pick_and_place_simple-Laptop-None-Desk-306/trial_T20190909_074933_198388": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "train/pick_and_place_simple-Kettle-None-Cabinet-18/trial_T20190918_172244_129893": {
+      "fully_connected": {
+        "utility": 1.0,
+        "cost": 6,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "chain": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "star": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "random_0": {
+        "utility": 1.0,
+        "cost": 3,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_1": {
+        "utility": 1.0,
+        "cost": 4,
+        "execution_edges": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "random_2": {
+        "utility": 1.0,
+        "cost": 2,
+        "execution_edges": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    }
+  }
+}
