@@ -1,0 +1,10 @@
+<unknown>:32: SyntaxWarning: invalid escape sequence '\('
+<unknown>:32: SyntaxWarning: invalid escape sequence '\('
+<unknown>:75: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:234: SyntaxWarning: invalid escape sequence '\%'
+<unknown>:32: SyntaxWarning: invalid escape sequence '\('
+<unknown>:32: SyntaxWarning: invalid escape sequence '\('
+<unknown>:75: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:234: SyntaxWarning: invalid escape sequence '\%'
+E:\zdhs_workbench\LLM-agent\baseline\ARG-Designer\experiment\model.py:591: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  t = torch.tensor(emb, device=self.args.device).float()

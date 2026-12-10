@@ -1,0 +1,31 @@
+﻿run,method,benchmark,questions,distinct_shapes,distinct_typed_graphs,graphs_with_tool,questions_by_explicit_tool
+8,gdesigner,humaneval,100,100,100,0,{}
+8,gdesigner,hotpotqa,100,80,99,0,{}
+8,gdesigner,math500,100,53,68,100,"{""Python execution"": 100}"
+8,gdesigner,alfworld,100,78,100,100,"{""TextWorld step"": 100}"
+8,gdesigner,ALL,400,311,367,200,"{""Python execution"": 100, ""TextWorld step"": 100}"
+8,gtd,humaneval,100,59,83,100,"{""Python execution"": 100}"
+8,gtd,hotpotqa,100,5,10,0,{}
+8,gtd,math500,100,25,77,0,{}
+8,gtd,alfworld,100,6,11,100,"{""TextWorld step"": 100}"
+8,gtd,ALL,400,95,181,200,"{""Python execution"": 100, ""TextWorld step"": 100}"
+8,arg_designer,humaneval,100,4,38,0,{}
+8,arg_designer,hotpotqa,100,28,94,0,{}
+8,arg_designer,math500,100,10,23,26,"{""Python execution"": 26}"
+8,arg_designer,alfworld,100,28,99,100,"{""TextWorld step"": 100}"
+8,arg_designer,ALL,400,63,254,126,"{""Python execution"": 26, ""TextWorld step"": 100}"
+9,gdesigner,humaneval,100,100,100,0,{}
+9,gdesigner,hotpotqa,100,100,100,0,{}
+9,gdesigner,math500,100,100,100,100,"{""Python execution"": 100}"
+9,gdesigner,alfworld,100,100,100,100,"{""TextWorld step"": 100}"
+9,gdesigner,ALL,400,400,400,200,"{""Python execution"": 100, ""TextWorld step"": 100}"
+9,gtd,humaneval,100,100,100,100,"{""Python execution"": 100}"
+9,gtd,hotpotqa,100,100,100,0,{}
+9,gtd,math500,100,100,100,0,{}
+9,gtd,alfworld,100,100,100,100,"{""TextWorld step"": 100}"
+9,gtd,ALL,400,400,400,200,"{""Python execution"": 100, ""TextWorld step"": 100}"
+9,arg_designer,humaneval,100,30,95,0,{}
+9,arg_designer,hotpotqa,100,36,97,0,{}
+9,arg_designer,math500,100,56,94,23,"{""Python execution"": 23}"
+9,arg_designer,alfworld,100,31,94,100,"{""TextWorld step"": 100}"
+9,arg_designer,ALL,400,109,376,123,"{""Python execution"": 23, ""TextWorld step"": 100}"

@@ -1,0 +1,75 @@
+{
+  "graphs": 1200,
+  "cells": {
+    "gdesigner/humaneval": {
+      "graphs": 100,
+      "observed_volume": 20.75923417539568,
+      "maximum_outside_error": 0.0
+    },
+    "gdesigner/hotpotqa": {
+      "graphs": 100,
+      "observed_volume": 17.213617385764834,
+      "maximum_outside_error": 0.0
+    },
+    "gdesigner/math500": {
+      "graphs": 100,
+      "observed_volume": 22.635710573713514,
+      "maximum_outside_error": 0.0
+    },
+    "gdesigner/alfworld": {
+      "graphs": 100,
+      "observed_volume": 20.303660094083046,
+      "maximum_outside_error": 0.0
+    },
+    "gtd/humaneval": {
+      "graphs": 100,
+      "observed_volume": 17.521172076229238,
+      "maximum_outside_error": 0.0
+    },
+    "gtd/hotpotqa": {
+      "graphs": 100,
+      "observed_volume": 17.327056620907083,
+      "maximum_outside_error": 0.0
+    },
+    "gtd/math500": {
+      "graphs": 100,
+      "observed_volume": 18.87537065049665,
+      "maximum_outside_error": 0.0
+    },
+    "gtd/alfworld": {
+      "graphs": 100,
+      "observed_volume": 17.073643140552857,
+      "maximum_outside_error": 0.0
+    },
+    "arg_designer/humaneval": {
+      "graphs": 100,
+      "observed_volume": 22.587302680225193,
+      "maximum_outside_error": 0.0
+    },
+    "arg_designer/hotpotqa": {
+      "graphs": 100,
+      "observed_volume": 24.58625674287851,
+      "maximum_outside_error": 0.0
+    },
+    "arg_designer/math500": {
+      "graphs": 100,
+      "observed_volume": 25.265695279107785,
+      "maximum_outside_error": 0.0
+    },
+    "arg_designer/alfworld": {
+      "graphs": 100,
+      "observed_volume": 22.330057732736694,
+      "maximum_outside_error": 0.0
+    }
+  },
+  "solver_tests": {
+    "gdesigner": {
+      "independent_test_directions": 14,
+      "maximum_error": 2.220446049250313e-16
+    },
+    "arg_designer": {
+      "independent_test_directions": 14,
+      "maximum_error": 8.881784197001252e-16
+    }
+  }
+}

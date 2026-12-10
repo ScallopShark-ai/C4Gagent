@@ -1,0 +1,158 @@
+{
+  "observations": 100,
+  "unique_codes": 100,
+  "unique_vectors": 100,
+  "width": 4,
+  "depth": 10,
+  "features": 2416,
+  "width_witness": [
+    "HumanEval/157"
+  ],
+  "depth_witness": [
+    "HumanEval/118",
+    "HumanEval/80",
+    "HumanEval/73"
+  ],
+  "observed_depth_counts": {
+    "5": 1,
+    "6": 28,
+    "7": 32,
+    "8": 27,
+    "9": 9,
+    "10": 3
+  },
+  "source_hashes": {
+    "E:\\zdhs_workbench\\LLM-agent\\C4Gagent\\experiment\\graph_varity\\humaneval\\gdesigner\\topologies.jsonl": "c8552b3823276e07eddb3c2694a4ac773fe3d46b76068ada2ea0ae0937c81871",
+    "E:\\zdhs_workbench\\LLM-agent\\C4Gagent\\experiment\\graph_varity\\humaneval\\encoding_by_question.csv": "899d63a779cd0ec0b3dbe681987e0d0c1299c6afda0da1d15922ac333b327580"
+  },
+  "reference_estimation": {
+    "reference_n": 131072,
+    "runs": [
+      {
+        "seed": 20261209,
+        "accepted": 65536,
+        "proposed": 72634,
+        "dimensions_observed": {
+          "(4, 4, 4, 4, 4, 4, 4, 4, 4, 4)": 65536
+        },
+        "projected_axes": [
+          {
+            "family": "role",
+            "group": 10,
+            "contrast": 0,
+            "eigenvalue": 5.9393629171608255
+          },
+          {
+            "family": "role",
+            "group": 10,
+            "contrast": 1,
+            "eigenvalue": 5.9393629171608255
+          },
+          {
+            "family": "role",
+            "group": 10,
+            "contrast": 2,
+            "eigenvalue": 5.9393629171608255
+          }
+        ],
+        "explained": [
+          0.007612718394626074,
+          0.007612718394626074,
+          0.007612718394626074
+        ],
+        "nonmax_proposal_probability": 1.473583802273642e-11
+      },
+      {
+        "seed": 4172603,
+        "accepted": 65536,
+        "proposed": 72557,
+        "dimensions_observed": {
+          "(4, 4, 4, 4, 4, 4, 4, 4, 4, 4)": 65536
+        },
+        "projected_axes": [
+          {
+            "family": "role",
+            "group": 10,
+            "contrast": 0,
+            "eigenvalue": 5.952109801990956
+          },
+          {
+            "family": "role",
+            "group": 10,
+            "contrast": 1,
+            "eigenvalue": 5.952109801990956
+          },
+          {
+            "family": "role",
+            "group": 10,
+            "contrast": 2,
+            "eigenvalue": 5.952109801990956
+          }
+        ],
+        "explained": [
+          0.007617358527893923,
+          0.007617358527893923,
+          0.007617358527893923
+        ],
+        "nonmax_proposal_probability": 1.473583802273642e-11
+      }
+    ],
+    "full_axes": [
+      {
+        "family": "role",
+        "group": 10,
+        "contrast": 0,
+        "eigenvalue": 5.945733623218487
+      },
+      {
+        "family": "role",
+        "group": 10,
+        "contrast": 1,
+        "eigenvalue": 5.945733623218487
+      },
+      {
+        "family": "role",
+        "group": 10,
+        "contrast": 2,
+        "eigenvalue": 5.945733623218487
+      }
+    ],
+    "explained": [
+      0.0076150363164328725,
+      0.0076150363164328725,
+      0.0076150363164328725
+    ]
+  },
+  "views": {
+    "full_space": {
+      "explained_variance_ratio": [
+        0.0076150363164328725,
+        0.0076150363164328725,
+        0.0076150363164328725
+      ],
+      "red_rank": 1,
+      "observed_distinct_3d": 2,
+      "red_note": "100 张图投影为 2 个位置，重合数分别为 97、3。",
+      "red_envelope_clipped": false,
+      "blue_exact_convex_hull": true,
+      "actual_variance_retained": 0.0006255703807640238,
+      "blue_planes": 10,
+      "max_excess": -1.8001448795820276
+    },
+    "observed": {
+      "explained_variance_ratio": [
+        0.07838532938014149,
+        0.0621637342098205,
+        0.06007685805122797
+      ],
+      "red_rank": 3,
+      "observed_distinct_3d": 100,
+      "red_note": "100 张图得到 100 个不同投影位置。",
+      "red_envelope_clipped": false,
+      "blue_exact_convex_hull": false,
+      "actual_variance_retained": 0.20062592164119014,
+      "blue_planes": 162,
+      "max_excess": -11.678621047180918
+    }
+  }
+}

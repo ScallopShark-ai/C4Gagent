@@ -1,0 +1,30 @@
+{
+  "denominator": "Convex hull of all structurally legal working DAGs in the original three PCA axes; role labels excluded.",
+  "fixed_nodes": "All ordered positive layer-width compositions. For each profile every edge-count interval between a pair of layers is independent. Consecutive layers require at least one incoming edge per target. Maximize every final facet normal over all profiles.",
+  "arg_designer": "Enumerate every predecessor choice for each node after the first, requiring a nonempty subset of its preceding at most 3 nodes, for sizes 2 through 6.",
+  "checks": "Reproduced all 1200 original XYZ points; tested support hull against all 1024 forward edge masks for 5 nodes; checked all observed points against their theoretical hull.",
+  "methods": {
+    "gdesigner": {
+      "search_volume": 1591.5639171703865,
+      "hull_vertices": 827,
+      "node_count": 13,
+      "layer_profiles": 4096,
+      "support_rounds": 7,
+      "max_facet_violation": 6.217248937900877e-15
+    },
+    "gtd": {
+      "search_volume": 457.83329919433436,
+      "hull_vertices": 509,
+      "node_count": 11,
+      "layer_profiles": 1024,
+      "support_rounds": 5,
+      "max_facet_violation": 5.773159728050814e-15
+    },
+    "arg_designer": {
+      "search_volume": 0.4115336792790093,
+      "hull_vertices": 41,
+      "ordered_graphs": 1201,
+      "distinct_layer_vectors": 550
+    }
+  }
+}

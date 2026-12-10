@@ -1,0 +1,91 @@
+{
+  "gdesigner": {
+    "queries": 14984,
+    "full_hull_volume": 213.78813441808458,
+    "full_hull_vertices": 6056,
+    "facet_support_excess_bound": 1.449532643038782e-07,
+    "screen_max_excess": 5.635492072997295e-13,
+    "screen_vertices": 151,
+    "depth": 13,
+    "width": 4,
+    "explained": [
+      0.023372776615216688,
+      0.019268308093613833,
+      0.01780410562823575
+    ],
+    "roles": [
+      "Project Manager",
+      "Algorithm Designer",
+      "Programming Expert",
+      "Test Analyst",
+      "Bug Fixer",
+      "Knowlegable Expert",
+      "Critic",
+      "Mathematician",
+      "Psychologist",
+      "Historian",
+      "Math Solver",
+      "Mathematical Analyst",
+      "Inspector"
+    ]
+  },
+  "gtd": {
+    "queries": 8400,
+    "full_hull_volume": 211.9439548539403,
+    "full_hull_vertices": 3285,
+    "facet_support_excess_bound": 1.5463379914061924e-07,
+    "screen_max_excess": 6.483702463810914e-13,
+    "screen_vertices": 108,
+    "depth": 11,
+    "width": 4,
+    "explained": [
+      0.02469561239911837,
+      0.02224217730256971,
+      0.019471795860062206
+    ],
+    "roles": [
+      "Algorithm Designer",
+      "Bug Fixer",
+      "Programming Expert",
+      "Test Analyst",
+      "Knowlegable Expert",
+      "Critic",
+      "Mathematician",
+      "MathSolver",
+      "ProblemDecomposer",
+      "CalculationChecker",
+      "ProgrammingExpert"
+    ]
+  },
+  "arg_designer": {
+    "queries": 265,
+    "full_hull_volume": 190.34679633161497,
+    "full_hull_vertices": 36,
+    "facet_support_excess_bound": 1.2597716006515628e-07,
+    "screen_max_excess": 4.3787196091216174e-13,
+    "screen_vertices": 15,
+    "depth": 6,
+    "width": 3,
+    "explained": [
+      0.19272776588405838,
+      0.1071563186633028,
+      0.0542660513564851
+    ],
+    "roles": [
+      "Project Manager",
+      "Algorithm Designer",
+      "Programming Expert",
+      "Test Analyst",
+      "Bug Fixer",
+      "Knowlegable Expert",
+      "Critic",
+      "Mathematician",
+      "Psychologist",
+      "Historian",
+      "Doctor",
+      "Math Solver",
+      "Mathematical Analyst",
+      "Inspector"
+    ]
+  }
+}

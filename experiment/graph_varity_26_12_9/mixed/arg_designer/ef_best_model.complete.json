@@ -1,0 +1,7 @@
+{
+  "epochs": 100,
+  "examples": 602,
+  "lr": 1e-05,
+  "seed": 20261209,
+  "batch_size": 16
+}

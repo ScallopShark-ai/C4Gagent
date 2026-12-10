@@ -1,0 +1,25 @@
+{
+ "working_roles": {
+  "a": "Project Manager",
+  "b": "Algorithm Designer",
+  "c": "Programming Expert",
+  "d": "Test Analyst",
+  "e": "Bug Fixer",
+  "f": "Knowlegable Expert",
+  "g": "Critic",
+  "h": "Mathematician",
+  "i": "Psychologist",
+  "j": "Historian",
+  "k": "Math Solver",
+  "l": "Mathematical Analyst",
+  "m": "Inspector"
+ },
+ "final": {
+  "role": "FinalWriteCode",
+  "code": "n"
+ },
+ "tools": {
+  "p": "Prompt-example Python test (conditional)"
+ },
+ "worker_space_sha256": "ac55d718f5a8d1e6f4215bc73b6158f1b50b3c0563353ec5df848af158464756"
+}

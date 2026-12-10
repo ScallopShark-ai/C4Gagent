@@ -1,0 +1,1154 @@
+[
+  {
+    "id": "HumanEval/39",
+    "roles": [
+      "Math Solver",
+      "Critic",
+      "Inspector",
+      "Test Analyst"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5ab3d1335542992ade7c6eb8",
+    "roles": [
+      "Math Solver",
+      "Critic",
+      "Inspector",
+      "Test Analyst"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "score": 0.0
+  },
+  {
+    "id": "train/geometry/113.json",
+    "roles": [
+      "Math Solver",
+      "Critic",
+      "Inspector",
+      "Test Analyst"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "train/pick_cool_then_place_in_recep-Bowl-None-Microwave-7/trial_T20190908_231310_981246",
+    "roles": [
+      "Math Solver",
+      "Critic",
+      "Inspector",
+      "Test Analyst"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/21",
+    "roles": [
+      "Math Solver",
+      "Critic",
+      "Inspector",
+      "Test Analyst"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5a891c6d554299669944a4b8",
+    "roles": [
+      "Math Solver",
+      "Critic",
+      "Inspector",
+      "Test Analyst"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "train/number_theory/217.json",
+    "roles": [
+      "Math Solver",
+      "Critic",
+      "Inspector",
+      "Test Analyst"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "train/pick_two_obj_and_place-Cloth-None-Toilet-417/trial_T20190908_152417_880895",
+    "roles": [
+      "Math Solver",
+      "Critic",
+      "Inspector",
+      "Test Analyst"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/1",
+    "roles": [
+      "Math Solver",
+      "Critic",
+      "Inspector",
+      "Test Analyst"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5abbead2554299114383a098",
+    "roles": [
+      "Math Solver",
+      "Critic",
+      "Inspector",
+      "Test Analyst"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "train/number_theory/617.json",
+    "roles": [
+      "Math Solver",
+      "Critic",
+      "Inspector",
+      "Test Analyst"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "train/look_at_obj_in_light-Statue-None-DeskLamp-319/trial_T20190907_035546_167548",
+    "roles": [
+      "Math Solver",
+      "Critic",
+      "Inspector",
+      "Test Analyst"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/15",
+    "roles": [
+      "Math Solver",
+      "Critic",
+      "Inspector",
+      "Test Analyst"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5ac3eb3b55429919431738b0",
+    "roles": [
+      "Math Solver",
+      "Critic",
+      "Inspector",
+      "Test Analyst"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "train/algebra/2198.json",
+    "roles": [
+      "Math Solver",
+      "Critic",
+      "Inspector",
+      "Test Analyst"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "train/pick_cool_then_place_in_recep-Pan-None-StoveBurner-18/trial_T20190906_181154_262087",
+    "roles": [
+      "Math Solver",
+      "Critic",
+      "Inspector",
+      "Test Analyst"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/12",
+    "roles": [
+      "Math Solver",
+      "Critic",
+      "Inspector",
+      "Test Analyst"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5ac1c79f5542994ab5c67e15",
+    "roles": [
+      "Math Solver",
+      "Critic",
+      "Inspector",
+      "Test Analyst"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "score": 0.0
+  },
+  {
+    "id": "train/prealgebra/514.json",
+    "roles": [
+      "Math Solver",
+      "Critic",
+      "Inspector",
+      "Test Analyst"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "train/pick_two_obj_and_place-SprayBottle-None-Toilet-422/trial_T20190908_164720_891084",
+    "roles": [
+      "Math Solver",
+      "Critic",
+      "Inspector",
+      "Test Analyst"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/37",
+    "roles": [
+      "Math Solver",
+      "Critic",
+      "Inspector",
+      "Test Analyst"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5ae0fbd5554299422ee9959b",
+    "roles": [
+      "Math Solver",
+      "Critic",
+      "Inspector",
+      "Test Analyst"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "score": 0.0
+  },
+  {
+    "id": "train/algebra/538.json",
+    "roles": [
+      "Math Solver",
+      "Critic",
+      "Inspector",
+      "Test Analyst"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "train/pick_clean_then_place_in_recep-Fork-None-Drawer-11/trial_T20190907_145719_972520",
+    "roles": [
+      "Math Solver",
+      "Critic",
+      "Inspector",
+      "Test Analyst"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/14",
+    "roles": [
+      "Math Solver",
+      "Critic",
+      "Inspector",
+      "Test Analyst"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5ac42d2c5542997ea680ca1b",
+    "roles": [
+      "Math Solver",
+      "Critic",
+      "Inspector",
+      "Test Analyst"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "train/geometry/275.json",
+    "roles": [
+      "Math Solver",
+      "Critic",
+      "Inspector",
+      "Test Analyst"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "train/pick_cool_then_place_in_recep-Bowl-None-Cabinet-18/trial_T20190908_031815_585714",
+    "roles": [
+      "Math Solver",
+      "Critic",
+      "Inspector",
+      "Test Analyst"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/38",
+    "roles": [
+      "Math Solver",
+      "Critic",
+      "Inspector",
+      "Test Analyst"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "score": 0.0
+  },
+  {
+    "id": "5a8329995542990548d0b1b2",
+    "roles": [
+      "Math Solver",
+      "Critic",
+      "Inspector",
+      "Test Analyst"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "train/counting_and_probability/5103.json",
+    "roles": [
+      "Math Solver",
+      "Critic",
+      "Inspector",
+      "Test Analyst"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "train/look_at_obj_in_light-Pillow-None-DeskLamp-301/trial_T20190908_012827_451848",
+    "roles": [
+      "Math Solver",
+      "Critic",
+      "Inspector",
+      "Test Analyst"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/10",
+    "roles": [
+      "Math Solver",
+      "Critic",
+      "Inspector",
+      "Test Analyst"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5ab9599f5542996be2020498",
+    "roles": [
+      "Math Solver",
+      "Critic",
+      "Inspector",
+      "Test Analyst"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "train/algebra/1700.json",
+    "roles": [
+      "Math Solver",
+      "Critic",
+      "Inspector",
+      "Test Analyst"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "train/pick_cool_then_place_in_recep-Plate-None-Shelf-1/trial_T20190908_224123_748784",
+    "roles": [
+      "Math Solver",
+      "Critic",
+      "Inspector",
+      "Test Analyst"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/16",
+    "roles": [
+      "Math Solver",
+      "Critic",
+      "Inspector",
+      "Test Analyst"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5abed8d35542997ec76fd380",
+    "roles": [
+      "Math Solver",
+      "Critic",
+      "Inspector",
+      "Test Analyst"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "train/algebra/1721.json",
+    "roles": [
+      "Math Solver",
+      "Critic",
+      "Inspector",
+      "Test Analyst"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "train/pick_clean_then_place_in_recep-Fork-None-Drawer-25/trial_T20190909_153001_245932",
+    "roles": [
+      "Math Solver",
+      "Critic",
+      "Inspector",
+      "Test Analyst"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/11",
+    "roles": [
+      "Math Solver",
+      "Critic",
+      "Inspector",
+      "Test Analyst"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5ae829a35542997ec2727737",
+    "roles": [
+      "Math Solver",
+      "Critic",
+      "Inspector",
+      "Test Analyst"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "train/intermediate_algebra/99.json",
+    "roles": [
+      "Math Solver",
+      "Critic",
+      "Inspector",
+      "Test Analyst"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "train/pick_heat_then_place_in_recep-Egg-None-DiningTable-18/trial_T20190908_051238_005636",
+    "roles": [
+      "Math Solver",
+      "Critic",
+      "Inspector",
+      "Test Analyst"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/47",
+    "roles": [
+      "Math Solver",
+      "Critic",
+      "Inspector",
+      "Test Analyst"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5adcde0055429947343537b8",
+    "roles": [
+      "Math Solver",
+      "Critic",
+      "Inspector",
+      "Test Analyst"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "train/intermediate_algebra/602.json",
+    "roles": [
+      "Math Solver",
+      "Critic",
+      "Inspector",
+      "Test Analyst"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "train/pick_and_place_simple-Candle-None-Toilet-413/trial_T20190909_104039_809266",
+    "roles": [
+      "Math Solver",
+      "Critic",
+      "Inspector",
+      "Test Analyst"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "score": 1.0
+  }
+]

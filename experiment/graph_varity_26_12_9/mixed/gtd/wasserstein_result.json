@@ -1,0 +1,80 @@
+[
+  {
+    "method": "gtd",
+    "benchmark_a": "humaneval",
+    "benchmark_b": "hotpotqa",
+    "samples_per_group": 100,
+    "wasserstein_1": 11.25,
+    "optimal_total_edits": 1125,
+    "null_mean": 11.265495495495495,
+    "null_q025": 11.17,
+    "null_q975": 11.370999999999999,
+    "permutation_p": 0.668,
+    "permutations": 999
+  },
+  {
+    "method": "gtd",
+    "benchmark_a": "humaneval",
+    "benchmark_b": "math500",
+    "samples_per_group": 100,
+    "wasserstein_1": 11.35,
+    "optimal_total_edits": 1135,
+    "null_mean": 11.341751751751751,
+    "null_q025": 11.23,
+    "null_q975": 11.45,
+    "permutation_p": 0.507,
+    "permutations": 999
+  },
+  {
+    "method": "gtd",
+    "benchmark_a": "humaneval",
+    "benchmark_b": "alfworld",
+    "samples_per_group": 100,
+    "wasserstein_1": 11.24,
+    "optimal_total_edits": 1124,
+    "null_mean": 11.18048048048048,
+    "null_q025": 11.06,
+    "null_q975": 11.3,
+    "permutation_p": 0.19,
+    "permutations": 999
+  },
+  {
+    "method": "gtd",
+    "benchmark_a": "hotpotqa",
+    "benchmark_b": "math500",
+    "samples_per_group": 100,
+    "wasserstein_1": 11.28,
+    "optimal_total_edits": 1128,
+    "null_mean": 11.281301301301301,
+    "null_q025": 11.16,
+    "null_q975": 11.4,
+    "permutation_p": 0.564,
+    "permutations": 999
+  },
+  {
+    "method": "gtd",
+    "benchmark_a": "hotpotqa",
+    "benchmark_b": "alfworld",
+    "samples_per_group": 100,
+    "wasserstein_1": 11.05,
+    "optimal_total_edits": 1105,
+    "null_mean": 11.080890890890892,
+    "null_q025": 10.969000000000001,
+    "null_q975": 11.21,
+    "permutation_p": 0.745,
+    "permutations": 999
+  },
+  {
+    "method": "gtd",
+    "benchmark_a": "math500",
+    "benchmark_b": "alfworld",
+    "samples_per_group": 100,
+    "wasserstein_1": 11.17,
+    "optimal_total_edits": 1117,
+    "null_mean": 11.2309009009009,
+    "null_q025": 11.13,
+    "null_q975": 11.35,
+    "permutation_p": 0.892,
+    "permutations": 999
+  }
+]

@@ -1,0 +1,27 @@
+{
+ "frozen": {
+  "gtd_models.pt": "e8683a229b9c92244f21310dc64990f0915edffc04332ec1ae4f8395e956ebea"
+ },
+ "space_sha256": "5c0637765c90d31f9156347de36ea6f4b918ecf0dfb73cb4aa0f79b4cedf0fa2",
+ "heldout_graphs": 400,
+ "heldout_node_calls": 0,
+ "heldout_environment_steps": 0,
+ "counts_at_freeze": {
+  "humaneval": [
+   1320,
+   0
+  ],
+  "hotpotqa": [
+   1440,
+   0
+  ],
+  "math500": [
+   1440,
+   0
+  ],
+  "alfworld": [
+   11148,
+   120
+  ]
+ }
+}

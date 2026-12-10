@@ -1,0 +1,28 @@
+{
+ "cases": {
+  "humaneval": {
+   "heldout_graphs": 100,
+   "sha256": "31c9b1f601f4be408e3380e3e3ac0b43a4787a0d318b84367b32025f4e929fe7",
+   "training_replies": 114
+  },
+  "hotpotqa": {
+   "heldout_graphs": 100,
+   "sha256": "046df894d77aaba04acfd0335b59f96e36d75cbca4812134eda9b0354e18c669",
+   "training_replies": 280
+  },
+  "math500": {
+   "heldout_graphs": 100,
+   "sha256": "28b799749cb6add0336472338b80df785d5d0d1e14ac1dce100a884cc6e536e5",
+   "training_replies": 280
+  },
+  "alfworld": {
+   "heldout_graphs": 100,
+   "sha256": "57704509b8233b0788436e76eac10ef47b8784f21f3a301bbeb954711366b326",
+   "training_replies": 2492
+  }
+ },
+ "worker_space_sha256": "ac55d718f5a8d1e6f4215bc73b6158f1b50b3c0563353ec5df848af158464756",
+ "weights": {
+  "gdesigner-release.pt": "8d7645bc59dd78fcc32a113642f0c37558fab1372ba2ab670d00a73157c4f240"
+ }
+}

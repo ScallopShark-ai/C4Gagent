@@ -1,0 +1,560 @@
+arg_cold_FullConnected_3: retained 28/32 successful workflows
+arg_cold_FullConnected_4: retained 30/32 successful workflows
+arg_cold_Mesh_4: retained 30/32 successful workflows
+arg_cold_FullConnected_5: retained 31/32 successful workflows
+arg_cold_Mesh_5: retained 29/32 successful workflows
+arg_cold_FullConnected_6: retained 30/32 successful workflows
+arg_cold_Mesh_6: retained 30/32 successful workflows
+Loaded precomputed embeddings: 14 entries
+Using provided role mapping: 14 roles
+TOKENS: START=14, END=15
+Updating node labels using unified role mapping
+Updating node labels using unified role mapping
+ARG best_model.pth: 190 train graphs, 18 separate validation graphs, 100 epochs
+Training model...
+Epoch 1/100, Average Training Loss: 19.6677, Role Prediction Accuracy: 13.08%
+Epoch 1/100, Validation Loss: 14.1169, Validation Role Accuracy: 12.81%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_best_model.pth, Epoch 1, Validation loss: 14.1169
+Epoch 2/100, Average Training Loss: 11.3144, Role Prediction Accuracy: 11.17%
+Epoch 2/100, Validation Loss: 7.4991, Validation Role Accuracy: 9.79%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_best_model.pth, Epoch 2, Validation loss: 7.4991
+Epoch 3/100, Average Training Loss: 6.0188, Role Prediction Accuracy: 14.00%
+Epoch 3/100, Validation Loss: 4.3873, Validation Role Accuracy: 15.31%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_best_model.pth, Epoch 3, Validation loss: 4.3873
+Epoch 4/100, Average Training Loss: 3.9912, Role Prediction Accuracy: 17.24%
+Epoch 4/100, Validation Loss: 3.5655, Validation Role Accuracy: 22.81%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_best_model.pth, Epoch 4, Validation loss: 3.5655
+Epoch 5/100, Average Training Loss: 3.4761, Role Prediction Accuracy: 19.93%
+Epoch 5/100, Validation Loss: 3.3443, Validation Role Accuracy: 19.17%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_best_model.pth, Epoch 5, Validation loss: 3.3443
+Epoch 6/100, Average Training Loss: 3.2961, Role Prediction Accuracy: 20.39%
+Epoch 6/100, Validation Loss: 3.2354, Validation Role Accuracy: 19.69%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_best_model.pth, Epoch 6, Validation loss: 3.2354
+Epoch 7/100, Average Training Loss: 3.2144, Role Prediction Accuracy: 22.21%
+Epoch 7/100, Validation Loss: 3.2659, Validation Role Accuracy: 18.44%
+Epoch 8/100, Average Training Loss: 3.1643, Role Prediction Accuracy: 23.66%
+Epoch 8/100, Validation Loss: 3.1696, Validation Role Accuracy: 19.69%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_best_model.pth, Epoch 8, Validation loss: 3.1696
+Epoch 9/100, Average Training Loss: 3.1063, Role Prediction Accuracy: 24.74%
+Epoch 9/100, Validation Loss: 3.1092, Validation Role Accuracy: 18.12%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_best_model.pth, Epoch 9, Validation loss: 3.1092
+Epoch 10/100, Average Training Loss: 3.0843, Role Prediction Accuracy: 24.68%
+Epoch 10/100, Validation Loss: 3.0725, Validation Role Accuracy: 24.27%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_best_model.pth, Epoch 10, Validation loss: 3.0725
+Epoch 11/100, Average Training Loss: 3.0703, Role Prediction Accuracy: 25.93%
+Epoch 11/100, Validation Loss: 3.0533, Validation Role Accuracy: 23.23%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_best_model.pth, Epoch 11, Validation loss: 3.0533
+Epoch 12/100, Average Training Loss: 3.0430, Role Prediction Accuracy: 26.84%
+Epoch 12/100, Validation Loss: 2.9985, Validation Role Accuracy: 25.83%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_best_model.pth, Epoch 12, Validation loss: 2.9985
+Epoch 13/100, Average Training Loss: 2.9873, Role Prediction Accuracy: 28.08%
+Epoch 13/100, Validation Loss: 3.0454, Validation Role Accuracy: 25.31%
+Epoch 14/100, Average Training Loss: 2.9224, Role Prediction Accuracy: 31.24%
+Epoch 14/100, Validation Loss: 2.9591, Validation Role Accuracy: 24.58%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_best_model.pth, Epoch 14, Validation loss: 2.9591
+Epoch 15/100, Average Training Loss: 2.9013, Role Prediction Accuracy: 32.22%
+Epoch 15/100, Validation Loss: 2.9264, Validation Role Accuracy: 31.88%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_best_model.pth, Epoch 15, Validation loss: 2.9264
+Epoch 16/100, Average Training Loss: 2.8313, Role Prediction Accuracy: 32.17%
+Epoch 16/100, Validation Loss: 2.8951, Validation Role Accuracy: 29.17%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_best_model.pth, Epoch 16, Validation loss: 2.8951
+Epoch 17/100, Average Training Loss: 2.7490, Role Prediction Accuracy: 34.70%
+Epoch 17/100, Validation Loss: 2.8601, Validation Role Accuracy: 30.21%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_best_model.pth, Epoch 17, Validation loss: 2.8601
+Epoch 18/100, Average Training Loss: 2.6706, Role Prediction Accuracy: 36.33%
+Epoch 18/100, Validation Loss: 2.7409, Validation Role Accuracy: 33.44%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_best_model.pth, Epoch 18, Validation loss: 2.7409
+Epoch 19/100, Average Training Loss: 2.5546, Role Prediction Accuracy: 38.33%
+Epoch 19/100, Validation Loss: 2.6704, Validation Role Accuracy: 30.00%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_best_model.pth, Epoch 19, Validation loss: 2.6704
+Epoch 20/100, Average Training Loss: 2.4615, Role Prediction Accuracy: 38.01%
+Epoch 20/100, Validation Loss: 2.5208, Validation Role Accuracy: 34.48%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_best_model.pth, Epoch 20, Validation loss: 2.5208
+Epoch 21/100, Average Training Loss: 2.3805, Role Prediction Accuracy: 41.26%
+Epoch 21/100, Validation Loss: 2.3963, Validation Role Accuracy: 35.21%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_best_model.pth, Epoch 21, Validation loss: 2.3963
+Epoch 22/100, Average Training Loss: 2.2747, Role Prediction Accuracy: 43.75%
+Epoch 22/100, Validation Loss: 2.3532, Validation Role Accuracy: 33.33%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_best_model.pth, Epoch 22, Validation loss: 2.3532
+Epoch 23/100, Average Training Loss: 2.2137, Role Prediction Accuracy: 46.14%
+Epoch 23/100, Validation Loss: 2.2615, Validation Role Accuracy: 40.83%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_best_model.pth, Epoch 23, Validation loss: 2.2615
+Epoch 24/100, Average Training Loss: 2.1097, Role Prediction Accuracy: 47.60%
+Epoch 24/100, Validation Loss: 2.2113, Validation Role Accuracy: 38.12%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_best_model.pth, Epoch 24, Validation loss: 2.2113
+Epoch 25/100, Average Training Loss: 2.0226, Role Prediction Accuracy: 48.41%
+Epoch 25/100, Validation Loss: 2.1422, Validation Role Accuracy: 39.38%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_best_model.pth, Epoch 25, Validation loss: 2.1422
+Epoch 26/100, Average Training Loss: 1.9784, Role Prediction Accuracy: 49.13%
+Epoch 26/100, Validation Loss: 2.0652, Validation Role Accuracy: 44.90%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_best_model.pth, Epoch 26, Validation loss: 2.0652
+Epoch 27/100, Average Training Loss: 1.9080, Role Prediction Accuracy: 49.36%
+Epoch 27/100, Validation Loss: 2.0037, Validation Role Accuracy: 46.25%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_best_model.pth, Epoch 27, Validation loss: 2.0037
+Epoch 28/100, Average Training Loss: 1.8264, Role Prediction Accuracy: 52.31%
+Epoch 28/100, Validation Loss: 1.9800, Validation Role Accuracy: 46.98%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_best_model.pth, Epoch 28, Validation loss: 1.9800
+Epoch 29/100, Average Training Loss: 1.7756, Role Prediction Accuracy: 53.00%
+Epoch 29/100, Validation Loss: 1.9765, Validation Role Accuracy: 41.98%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_best_model.pth, Epoch 29, Validation loss: 1.9765
+Epoch 30/100, Average Training Loss: 1.7339, Role Prediction Accuracy: 53.52%
+Epoch 30/100, Validation Loss: 1.8288, Validation Role Accuracy: 49.17%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_best_model.pth, Epoch 30, Validation loss: 1.8288
+Epoch 31/100, Average Training Loss: 1.7125, Role Prediction Accuracy: 53.85%
+Epoch 31/100, Validation Loss: 1.8060, Validation Role Accuracy: 49.79%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_best_model.pth, Epoch 31, Validation loss: 1.8060
+Epoch 32/100, Average Training Loss: 1.6424, Role Prediction Accuracy: 54.62%
+Epoch 32/100, Validation Loss: 1.8407, Validation Role Accuracy: 48.33%
+Epoch 33/100, Average Training Loss: 1.6303, Role Prediction Accuracy: 53.64%
+Epoch 33/100, Validation Loss: 1.7578, Validation Role Accuracy: 46.04%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_best_model.pth, Epoch 33, Validation loss: 1.7578
+Epoch 34/100, Average Training Loss: 1.5948, Role Prediction Accuracy: 54.74%
+Epoch 34/100, Validation Loss: 1.8233, Validation Role Accuracy: 44.48%
+Epoch 35/100, Average Training Loss: 1.6019, Role Prediction Accuracy: 56.33%
+Epoch 35/100, Validation Loss: 1.7861, Validation Role Accuracy: 50.21%
+Epoch 36/100, Average Training Loss: 1.5609, Role Prediction Accuracy: 55.39%
+Epoch 36/100, Validation Loss: 1.7439, Validation Role Accuracy: 50.21%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_best_model.pth, Epoch 36, Validation loss: 1.7439
+Epoch 37/100, Average Training Loss: 1.5352, Role Prediction Accuracy: 55.79%
+Epoch 37/100, Validation Loss: 1.6983, Validation Role Accuracy: 50.83%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_best_model.pth, Epoch 37, Validation loss: 1.6983
+Epoch 38/100, Average Training Loss: 1.5053, Role Prediction Accuracy: 56.73%
+Epoch 38/100, Validation Loss: 1.6901, Validation Role Accuracy: 51.56%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_best_model.pth, Epoch 38, Validation loss: 1.6901
+Epoch 39/100, Average Training Loss: 1.4983, Role Prediction Accuracy: 57.36%
+Epoch 39/100, Validation Loss: 1.7280, Validation Role Accuracy: 48.44%
+Epoch 40/100, Average Training Loss: 1.4931, Role Prediction Accuracy: 57.94%
+Epoch 40/100, Validation Loss: 1.6434, Validation Role Accuracy: 52.08%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_best_model.pth, Epoch 40, Validation loss: 1.6434
+Epoch 41/100, Average Training Loss: 1.4878, Role Prediction Accuracy: 58.64%
+Epoch 41/100, Validation Loss: 1.6021, Validation Role Accuracy: 54.17%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_best_model.pth, Epoch 41, Validation loss: 1.6021
+Epoch 42/100, Average Training Loss: 1.4930, Role Prediction Accuracy: 57.38%
+Epoch 42/100, Validation Loss: 1.6453, Validation Role Accuracy: 52.50%
+Epoch 43/100, Average Training Loss: 1.4514, Role Prediction Accuracy: 58.25%
+Epoch 43/100, Validation Loss: 1.6368, Validation Role Accuracy: 52.40%
+Epoch 44/100, Average Training Loss: 1.4435, Role Prediction Accuracy: 57.75%
+Epoch 44/100, Validation Loss: 1.5793, Validation Role Accuracy: 56.25%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_best_model.pth, Epoch 44, Validation loss: 1.5793
+Epoch 45/100, Average Training Loss: 1.4339, Role Prediction Accuracy: 58.29%
+Epoch 45/100, Validation Loss: 1.5867, Validation Role Accuracy: 49.90%
+Epoch 46/100, Average Training Loss: 1.4188, Role Prediction Accuracy: 57.90%
+Epoch 46/100, Validation Loss: 1.6203, Validation Role Accuracy: 51.56%
+Epoch 47/100, Average Training Loss: 1.4138, Role Prediction Accuracy: 57.87%
+Epoch 47/100, Validation Loss: 1.5655, Validation Role Accuracy: 55.73%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_best_model.pth, Epoch 47, Validation loss: 1.5655
+Epoch 48/100, Average Training Loss: 1.4083, Role Prediction Accuracy: 58.85%
+Epoch 48/100, Validation Loss: 1.6015, Validation Role Accuracy: 50.73%
+Epoch 49/100, Average Training Loss: 1.3949, Role Prediction Accuracy: 60.22%
+Epoch 49/100, Validation Loss: 1.6232, Validation Role Accuracy: 51.25%
+Epoch 50/100, Average Training Loss: 1.4036, Role Prediction Accuracy: 59.13%
+Epoch 50/100, Validation Loss: 1.5372, Validation Role Accuracy: 55.73%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_best_model.pth, Epoch 50, Validation loss: 1.5372
+Epoch 51/100, Average Training Loss: 1.4158, Role Prediction Accuracy: 57.18%
+Epoch 51/100, Validation Loss: 1.5661, Validation Role Accuracy: 53.85%
+Epoch 52/100, Average Training Loss: 1.4203, Role Prediction Accuracy: 56.94%
+Epoch 52/100, Validation Loss: 1.5424, Validation Role Accuracy: 55.21%
+Epoch 53/100, Average Training Loss: 1.3712, Role Prediction Accuracy: 59.90%
+Epoch 53/100, Validation Loss: 1.5278, Validation Role Accuracy: 55.21%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_best_model.pth, Epoch 53, Validation loss: 1.5278
+Epoch 54/100, Average Training Loss: 1.3596, Role Prediction Accuracy: 59.54%
+Epoch 54/100, Validation Loss: 1.5944, Validation Role Accuracy: 52.29%
+Epoch 55/100, Average Training Loss: 1.3673, Role Prediction Accuracy: 58.57%
+Epoch 55/100, Validation Loss: 1.5041, Validation Role Accuracy: 55.94%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_best_model.pth, Epoch 55, Validation loss: 1.5041
+Epoch 56/100, Average Training Loss: 1.3694, Role Prediction Accuracy: 59.77%
+Epoch 56/100, Validation Loss: 1.5416, Validation Role Accuracy: 54.38%
+Epoch 57/100, Average Training Loss: 1.3641, Role Prediction Accuracy: 58.86%
+Epoch 57/100, Validation Loss: 1.5017, Validation Role Accuracy: 53.54%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_best_model.pth, Epoch 57, Validation loss: 1.5017
+Epoch 58/100, Average Training Loss: 1.3607, Role Prediction Accuracy: 60.23%
+Epoch 58/100, Validation Loss: 1.5007, Validation Role Accuracy: 54.38%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_best_model.pth, Epoch 58, Validation loss: 1.5007
+Epoch 59/100, Average Training Loss: 1.3693, Role Prediction Accuracy: 58.91%
+Epoch 59/100, Validation Loss: 1.5266, Validation Role Accuracy: 58.12%
+Epoch 60/100, Average Training Loss: 1.3495, Role Prediction Accuracy: 58.80%
+Epoch 60/100, Validation Loss: 1.5023, Validation Role Accuracy: 54.90%
+Epoch 61/100, Average Training Loss: 1.3615, Role Prediction Accuracy: 57.48%
+Epoch 61/100, Validation Loss: 1.5080, Validation Role Accuracy: 54.58%
+Epoch 62/100, Average Training Loss: 1.3692, Role Prediction Accuracy: 59.00%
+Epoch 62/100, Validation Loss: 1.5179, Validation Role Accuracy: 48.12%
+Epoch 63/100, Average Training Loss: 1.3733, Role Prediction Accuracy: 57.51%
+Epoch 63/100, Validation Loss: 1.4835, Validation Role Accuracy: 55.73%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_best_model.pth, Epoch 63, Validation loss: 1.4835
+Epoch 64/100, Average Training Loss: 1.3426, Role Prediction Accuracy: 58.73%
+Epoch 64/100, Validation Loss: 1.5289, Validation Role Accuracy: 54.90%
+Epoch 65/100, Average Training Loss: 1.3638, Role Prediction Accuracy: 57.93%
+Epoch 65/100, Validation Loss: 1.5730, Validation Role Accuracy: 47.40%
+Epoch 66/100, Average Training Loss: 1.3469, Role Prediction Accuracy: 59.99%
+Epoch 66/100, Validation Loss: 1.5198, Validation Role Accuracy: 53.85%
+Epoch 67/100, Average Training Loss: 1.3444, Role Prediction Accuracy: 59.52%
+Epoch 67/100, Validation Loss: 1.4932, Validation Role Accuracy: 53.85%
+Epoch 68/100, Average Training Loss: 1.3397, Role Prediction Accuracy: 59.65%
+Epoch 68/100, Validation Loss: 1.5209, Validation Role Accuracy: 54.90%
+Epoch 69/100, Average Training Loss: 1.3424, Role Prediction Accuracy: 59.39%
+Epoch 69/100, Validation Loss: 1.5340, Validation Role Accuracy: 55.21%
+Epoch 70/100, Average Training Loss: 1.3366, Role Prediction Accuracy: 59.61%
+Epoch 70/100, Validation Loss: 1.4904, Validation Role Accuracy: 55.10%
+Epoch 71/100, Average Training Loss: 1.3381, Role Prediction Accuracy: 60.13%
+Epoch 71/100, Validation Loss: 1.5121, Validation Role Accuracy: 55.94%
+Epoch 72/100, Average Training Loss: 1.3348, Role Prediction Accuracy: 58.88%
+Epoch 72/100, Validation Loss: 1.5383, Validation Role Accuracy: 55.10%
+Epoch 73/100, Average Training Loss: 1.3396, Role Prediction Accuracy: 59.54%
+Epoch 73/100, Validation Loss: 1.5427, Validation Role Accuracy: 54.06%
+Epoch 74/100, Average Training Loss: 1.3327, Role Prediction Accuracy: 59.86%
+Epoch 74/100, Validation Loss: 1.5268, Validation Role Accuracy: 55.73%
+Epoch 75/100, Average Training Loss: 1.3588, Role Prediction Accuracy: 59.11%
+Epoch 75/100, Validation Loss: 1.4990, Validation Role Accuracy: 55.10%
+Epoch 76/100, Average Training Loss: 1.3385, Role Prediction Accuracy: 59.54%
+Epoch 76/100, Validation Loss: 1.5150, Validation Role Accuracy: 54.38%
+Epoch 77/100, Average Training Loss: 1.3322, Role Prediction Accuracy: 59.13%
+Epoch 77/100, Validation Loss: 1.5006, Validation Role Accuracy: 55.73%
+Epoch 78/100, Average Training Loss: 1.3475, Role Prediction Accuracy: 59.07%
+Epoch 78/100, Validation Loss: 1.5228, Validation Role Accuracy: 55.94%
+Epoch 79/100, Average Training Loss: 1.3376, Role Prediction Accuracy: 59.21%
+Epoch 79/100, Validation Loss: 1.5683, Validation Role Accuracy: 55.73%
+Epoch 80/100, Average Training Loss: 1.3257, Role Prediction Accuracy: 59.10%
+Epoch 80/100, Validation Loss: 1.5311, Validation Role Accuracy: 53.85%
+Epoch 81/100, Average Training Loss: 1.3286, Role Prediction Accuracy: 60.30%
+Epoch 81/100, Validation Loss: 1.5400, Validation Role Accuracy: 55.42%
+Epoch 82/100, Average Training Loss: 1.3368, Role Prediction Accuracy: 59.30%
+Epoch 82/100, Validation Loss: 1.5483, Validation Role Accuracy: 54.38%
+Epoch 83/100, Average Training Loss: 1.3312, Role Prediction Accuracy: 59.42%
+Epoch 83/100, Validation Loss: 1.5447, Validation Role Accuracy: 54.90%
+Epoch 84/100, Average Training Loss: 1.3328, Role Prediction Accuracy: 59.01%
+Epoch 84/100, Validation Loss: 1.5633, Validation Role Accuracy: 53.85%
+Epoch 85/100, Average Training Loss: 1.3316, Role Prediction Accuracy: 58.98%
+Epoch 85/100, Validation Loss: 1.5891, Validation Role Accuracy: 53.85%
+Epoch 86/100, Average Training Loss: 1.3512, Role Prediction Accuracy: 59.54%
+Epoch 86/100, Validation Loss: 1.5956, Validation Role Accuracy: 55.21%
+Epoch 87/100, Average Training Loss: 1.3413, Role Prediction Accuracy: 59.54%
+Epoch 87/100, Validation Loss: 1.5590, Validation Role Accuracy: 54.38%
+Epoch 88/100, Average Training Loss: 1.3329, Role Prediction Accuracy: 60.44%
+Epoch 88/100, Validation Loss: 1.5956, Validation Role Accuracy: 53.12%
+Epoch 89/100, Average Training Loss: 1.3400, Role Prediction Accuracy: 59.57%
+Epoch 89/100, Validation Loss: 1.5907, Validation Role Accuracy: 55.42%
+Epoch 90/100, Average Training Loss: 1.3301, Role Prediction Accuracy: 59.21%
+Epoch 90/100, Validation Loss: 1.5990, Validation Role Accuracy: 51.35%
+Epoch 91/100, Average Training Loss: 1.3343, Role Prediction Accuracy: 60.02%
+Epoch 91/100, Validation Loss: 1.5855, Validation Role Accuracy: 56.25%
+Epoch 92/100, Average Training Loss: 1.3375, Role Prediction Accuracy: 59.46%
+Epoch 92/100, Validation Loss: 1.5585, Validation Role Accuracy: 55.73%
+Epoch 93/100, Average Training Loss: 1.3266, Role Prediction Accuracy: 59.52%
+Epoch 93/100, Validation Loss: 1.5945, Validation Role Accuracy: 51.56%
+Epoch 94/100, Average Training Loss: 1.3222, Role Prediction Accuracy: 60.08%
+Epoch 94/100, Validation Loss: 1.6001, Validation Role Accuracy: 54.38%
+Epoch 95/100, Average Training Loss: 1.3188, Role Prediction Accuracy: 59.78%
+Epoch 95/100, Validation Loss: 1.5541, Validation Role Accuracy: 57.60%
+Epoch 96/100, Average Training Loss: 1.3256, Role Prediction Accuracy: 59.71%
+Epoch 96/100, Validation Loss: 1.5620, Validation Role Accuracy: 57.60%
+Epoch 97/100, Average Training Loss: 1.3310, Role Prediction Accuracy: 59.61%
+Epoch 97/100, Validation Loss: 1.6054, Validation Role Accuracy: 56.56%
+Epoch 98/100, Average Training Loss: 1.3306, Role Prediction Accuracy: 58.59%
+Epoch 98/100, Validation Loss: 1.5749, Validation Role Accuracy: 55.21%
+Epoch 99/100, Average Training Loss: 1.3166, Role Prediction Accuracy: 59.71%
+Epoch 99/100, Validation Loss: 1.5932, Validation Role Accuracy: 56.25%
+Epoch 100/100, Average Training Loss: 1.3106, Role Prediction Accuracy: 59.71%
+Epoch 100/100, Validation Loss: 1.6174, Validation Role Accuracy: 54.90%
+Training completed. Best model at Epoch 63, Validation loss: 1.4835
+arg_efficiency_pruned: retained 41/48 successful workflows
+arg_efficiency_Chain_2: retained 40/48 successful workflows
+arg_efficiency_Chain_3: retained 40/48 successful workflows
+arg_efficiency_Star_3: retained 41/48 successful workflows
+arg_efficiency_Chain_4: retained 44/48 successful workflows
+arg_efficiency_Star_4: retained 44/48 successful workflows
+arg_efficiency_Layered_4: retained 40/48 successful workflows
+arg_efficiency_Chain_5: retained 42/48 successful workflows
+arg_efficiency_Star_5: retained 41/48 successful workflows
+arg_efficiency_Layered_5: retained 43/48 successful workflows
+arg_efficiency_Chain_6: retained 40/48 successful workflows
+arg_efficiency_Star_6: retained 43/48 successful workflows
+arg_efficiency_Layered_6: retained 43/48 successful workflows
+Loaded precomputed embeddings: 14 entries
+Using provided role mapping: 14 roles
+TOKENS: START=14, END=15
+Updating node labels using unified role mapping
+ARG ef_best_model.pth: 602 train graphs, 0 separate validation graphs, 100 epochs
+Training model...
+Epoch 1/100, Average Training Loss: 253.0148, Role Prediction Accuracy: 14.14%
+Epoch 1/100, Validation Loss: 232.6466, Validation Role Accuracy: 13.72%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 1, Validation loss: 232.6466
+Epoch 2/100, Average Training Loss: 210.8992, Role Prediction Accuracy: 12.73%
+Epoch 2/100, Validation Loss: 178.7727, Validation Role Accuracy: 12.39%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 2, Validation loss: 178.7727
+Epoch 3/100, Average Training Loss: 165.1904, Role Prediction Accuracy: 13.44%
+Epoch 3/100, Validation Loss: 147.4066, Validation Role Accuracy: 13.45%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 3, Validation loss: 147.4066
+Epoch 4/100, Average Training Loss: 141.7176, Role Prediction Accuracy: 12.47%
+Epoch 4/100, Validation Loss: 131.3895, Validation Role Accuracy: 12.02%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 4, Validation loss: 131.3895
+Epoch 5/100, Average Training Loss: 100.9980, Role Prediction Accuracy: 12.88%
+Epoch 5/100, Validation Loss: 74.5145, Validation Role Accuracy: 13.06%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 5, Validation loss: 74.5145
+Epoch 6/100, Average Training Loss: 50.8439, Role Prediction Accuracy: 11.12%
+Epoch 6/100, Validation Loss: 26.9823, Validation Role Accuracy: 10.82%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 6, Validation loss: 26.9823
+Epoch 7/100, Average Training Loss: 17.2286, Role Prediction Accuracy: 11.33%
+Epoch 7/100, Validation Loss: 13.4479, Validation Role Accuracy: 11.85%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 7, Validation loss: 13.4479
+Epoch 8/100, Average Training Loss: 12.4730, Role Prediction Accuracy: 13.01%
+Epoch 8/100, Validation Loss: 11.7657, Validation Role Accuracy: 15.16%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 8, Validation loss: 11.7657
+Epoch 9/100, Average Training Loss: 11.5323, Role Prediction Accuracy: 14.82%
+Epoch 9/100, Validation Loss: 10.9747, Validation Role Accuracy: 15.67%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 9, Validation loss: 10.9747
+Epoch 10/100, Average Training Loss: 10.8759, Role Prediction Accuracy: 15.38%
+Epoch 10/100, Validation Loss: 10.5650, Validation Role Accuracy: 15.82%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 10, Validation loss: 10.5650
+Epoch 11/100, Average Training Loss: 10.5823, Role Prediction Accuracy: 15.75%
+Epoch 11/100, Validation Loss: 10.3526, Validation Role Accuracy: 16.16%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 11, Validation loss: 10.3526
+Epoch 12/100, Average Training Loss: 10.1630, Role Prediction Accuracy: 16.70%
+Epoch 12/100, Validation Loss: 10.1130, Validation Role Accuracy: 17.55%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 12, Validation loss: 10.1130
+Epoch 13/100, Average Training Loss: 9.9537, Role Prediction Accuracy: 17.46%
+Epoch 13/100, Validation Loss: 9.8768, Validation Role Accuracy: 17.96%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 13, Validation loss: 9.8768
+Epoch 14/100, Average Training Loss: 9.8756, Role Prediction Accuracy: 17.65%
+Epoch 14/100, Validation Loss: 9.8140, Validation Role Accuracy: 18.40%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 14, Validation loss: 9.8140
+Epoch 15/100, Average Training Loss: 9.6616, Role Prediction Accuracy: 19.04%
+Epoch 15/100, Validation Loss: 9.4899, Validation Role Accuracy: 18.90%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 15, Validation loss: 9.4899
+Epoch 16/100, Average Training Loss: 9.4116, Role Prediction Accuracy: 18.81%
+Epoch 16/100, Validation Loss: 9.2314, Validation Role Accuracy: 19.43%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 16, Validation loss: 9.2314
+Epoch 17/100, Average Training Loss: 9.1479, Role Prediction Accuracy: 19.68%
+Epoch 17/100, Validation Loss: 8.9394, Validation Role Accuracy: 20.02%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 17, Validation loss: 8.9394
+Epoch 18/100, Average Training Loss: 8.9489, Role Prediction Accuracy: 20.25%
+Epoch 18/100, Validation Loss: 8.7892, Validation Role Accuracy: 20.40%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 18, Validation loss: 8.7892
+Epoch 19/100, Average Training Loss: 8.6656, Role Prediction Accuracy: 21.30%
+Epoch 19/100, Validation Loss: 8.5524, Validation Role Accuracy: 21.01%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 19, Validation loss: 8.5524
+Epoch 20/100, Average Training Loss: 8.5221, Role Prediction Accuracy: 21.71%
+Epoch 20/100, Validation Loss: 8.2632, Validation Role Accuracy: 22.21%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 20, Validation loss: 8.2632
+Epoch 21/100, Average Training Loss: 8.3132, Role Prediction Accuracy: 22.56%
+Epoch 21/100, Validation Loss: 8.1007, Validation Role Accuracy: 22.50%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 21, Validation loss: 8.1007
+Epoch 22/100, Average Training Loss: 8.0499, Role Prediction Accuracy: 23.04%
+Epoch 22/100, Validation Loss: 7.8717, Validation Role Accuracy: 23.91%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 22, Validation loss: 7.8717
+Epoch 23/100, Average Training Loss: 7.9619, Role Prediction Accuracy: 23.44%
+Epoch 23/100, Validation Loss: 7.6269, Validation Role Accuracy: 24.36%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 23, Validation loss: 7.6269
+Epoch 24/100, Average Training Loss: 7.7592, Role Prediction Accuracy: 24.88%
+Epoch 24/100, Validation Loss: 7.5928, Validation Role Accuracy: 24.07%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 24, Validation loss: 7.5928
+Epoch 25/100, Average Training Loss: 7.6033, Role Prediction Accuracy: 25.13%
+Epoch 25/100, Validation Loss: 7.4001, Validation Role Accuracy: 25.10%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 25, Validation loss: 7.4001
+Epoch 26/100, Average Training Loss: 7.4722, Role Prediction Accuracy: 24.76%
+Epoch 26/100, Validation Loss: 7.2667, Validation Role Accuracy: 24.20%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 26, Validation loss: 7.2667
+Epoch 27/100, Average Training Loss: 7.2307, Role Prediction Accuracy: 25.31%
+Epoch 27/100, Validation Loss: 7.0849, Validation Role Accuracy: 25.17%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 27, Validation loss: 7.0849
+Epoch 28/100, Average Training Loss: 7.1555, Role Prediction Accuracy: 25.45%
+Epoch 28/100, Validation Loss: 7.0319, Validation Role Accuracy: 25.22%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 28, Validation loss: 7.0319
+Epoch 29/100, Average Training Loss: 6.9880, Role Prediction Accuracy: 24.92%
+Epoch 29/100, Validation Loss: 6.7695, Validation Role Accuracy: 25.76%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 29, Validation loss: 6.7695
+Epoch 30/100, Average Training Loss: 6.8873, Role Prediction Accuracy: 26.26%
+Epoch 30/100, Validation Loss: 6.6234, Validation Role Accuracy: 27.13%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 30, Validation loss: 6.6234
+Epoch 31/100, Average Training Loss: 6.6408, Role Prediction Accuracy: 26.27%
+Epoch 31/100, Validation Loss: 6.5091, Validation Role Accuracy: 26.61%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 31, Validation loss: 6.5091
+Epoch 32/100, Average Training Loss: 6.6027, Role Prediction Accuracy: 26.44%
+Epoch 32/100, Validation Loss: 6.3452, Validation Role Accuracy: 27.62%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 32, Validation loss: 6.3452
+Epoch 33/100, Average Training Loss: 6.3759, Role Prediction Accuracy: 27.79%
+Epoch 33/100, Validation Loss: 6.2048, Validation Role Accuracy: 27.79%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 33, Validation loss: 6.2048
+Epoch 34/100, Average Training Loss: 6.3163, Role Prediction Accuracy: 28.50%
+Epoch 34/100, Validation Loss: 6.1448, Validation Role Accuracy: 27.44%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 34, Validation loss: 6.1448
+Epoch 35/100, Average Training Loss: 6.2150, Role Prediction Accuracy: 27.93%
+Epoch 35/100, Validation Loss: 5.9874, Validation Role Accuracy: 29.16%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 35, Validation loss: 5.9874
+Epoch 36/100, Average Training Loss: 6.0142, Role Prediction Accuracy: 28.03%
+Epoch 36/100, Validation Loss: 5.9301, Validation Role Accuracy: 29.08%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 36, Validation loss: 5.9301
+Epoch 37/100, Average Training Loss: 5.9688, Role Prediction Accuracy: 29.29%
+Epoch 37/100, Validation Loss: 5.7740, Validation Role Accuracy: 29.83%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 37, Validation loss: 5.7740
+Epoch 38/100, Average Training Loss: 5.8026, Role Prediction Accuracy: 29.55%
+Epoch 38/100, Validation Loss: 5.7225, Validation Role Accuracy: 29.86%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 38, Validation loss: 5.7225
+Epoch 39/100, Average Training Loss: 5.7313, Role Prediction Accuracy: 29.82%
+Epoch 39/100, Validation Loss: 5.5446, Validation Role Accuracy: 31.10%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 39, Validation loss: 5.5446
+Epoch 40/100, Average Training Loss: 5.6668, Role Prediction Accuracy: 30.12%
+Epoch 40/100, Validation Loss: 5.4501, Validation Role Accuracy: 31.17%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 40, Validation loss: 5.4501
+Epoch 41/100, Average Training Loss: 5.5764, Role Prediction Accuracy: 30.96%
+Epoch 41/100, Validation Loss: 5.3693, Validation Role Accuracy: 31.63%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 41, Validation loss: 5.3693
+Epoch 42/100, Average Training Loss: 5.5201, Role Prediction Accuracy: 31.00%
+Epoch 42/100, Validation Loss: 5.2747, Validation Role Accuracy: 31.98%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 42, Validation loss: 5.2747
+Epoch 43/100, Average Training Loss: 5.3792, Role Prediction Accuracy: 31.41%
+Epoch 43/100, Validation Loss: 5.2308, Validation Role Accuracy: 31.73%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 43, Validation loss: 5.2308
+Epoch 44/100, Average Training Loss: 5.3733, Role Prediction Accuracy: 30.96%
+Epoch 44/100, Validation Loss: 5.1171, Validation Role Accuracy: 31.92%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 44, Validation loss: 5.1171
+Epoch 45/100, Average Training Loss: 5.2352, Role Prediction Accuracy: 31.61%
+Epoch 45/100, Validation Loss: 5.1255, Validation Role Accuracy: 32.28%
+Epoch 46/100, Average Training Loss: 5.2273, Role Prediction Accuracy: 32.84%
+Epoch 46/100, Validation Loss: 5.0006, Validation Role Accuracy: 31.92%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 46, Validation loss: 5.0006
+Epoch 47/100, Average Training Loss: 5.0578, Role Prediction Accuracy: 32.27%
+Epoch 47/100, Validation Loss: 4.9322, Validation Role Accuracy: 31.86%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 47, Validation loss: 4.9322
+Epoch 48/100, Average Training Loss: 5.0286, Role Prediction Accuracy: 31.41%
+Epoch 48/100, Validation Loss: 4.9064, Validation Role Accuracy: 32.54%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 48, Validation loss: 4.9064
+Epoch 49/100, Average Training Loss: 5.0145, Role Prediction Accuracy: 32.80%
+Epoch 49/100, Validation Loss: 4.7834, Validation Role Accuracy: 33.25%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 49, Validation loss: 4.7834
+Epoch 50/100, Average Training Loss: 4.9168, Role Prediction Accuracy: 33.08%
+Epoch 50/100, Validation Loss: 4.7535, Validation Role Accuracy: 33.21%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 50, Validation loss: 4.7535
+Epoch 51/100, Average Training Loss: 4.8416, Role Prediction Accuracy: 32.42%
+Epoch 51/100, Validation Loss: 4.7205, Validation Role Accuracy: 33.03%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 51, Validation loss: 4.7205
+Epoch 52/100, Average Training Loss: 4.7843, Role Prediction Accuracy: 33.86%
+Epoch 52/100, Validation Loss: 4.5609, Validation Role Accuracy: 34.11%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 52, Validation loss: 4.5609
+Epoch 53/100, Average Training Loss: 4.6955, Role Prediction Accuracy: 33.11%
+Epoch 53/100, Validation Loss: 4.5751, Validation Role Accuracy: 33.38%
+Epoch 54/100, Average Training Loss: 4.6285, Role Prediction Accuracy: 33.70%
+Epoch 54/100, Validation Loss: 4.5031, Validation Role Accuracy: 34.15%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 54, Validation loss: 4.5031
+Epoch 55/100, Average Training Loss: 4.6758, Role Prediction Accuracy: 33.92%
+Epoch 55/100, Validation Loss: 4.4276, Validation Role Accuracy: 35.56%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 55, Validation loss: 4.4276
+Epoch 56/100, Average Training Loss: 4.5425, Role Prediction Accuracy: 34.53%
+Epoch 56/100, Validation Loss: 4.4296, Validation Role Accuracy: 35.44%
+Epoch 57/100, Average Training Loss: 4.4486, Role Prediction Accuracy: 33.79%
+Epoch 57/100, Validation Loss: 4.3527, Validation Role Accuracy: 35.62%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 57, Validation loss: 4.3527
+Epoch 58/100, Average Training Loss: 4.4624, Role Prediction Accuracy: 34.31%
+Epoch 58/100, Validation Loss: 4.2860, Validation Role Accuracy: 36.14%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 58, Validation loss: 4.2860
+Epoch 59/100, Average Training Loss: 4.3476, Role Prediction Accuracy: 35.29%
+Epoch 59/100, Validation Loss: 4.2297, Validation Role Accuracy: 36.40%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 59, Validation loss: 4.2297
+Epoch 60/100, Average Training Loss: 4.3379, Role Prediction Accuracy: 36.10%
+Epoch 60/100, Validation Loss: 4.1590, Validation Role Accuracy: 36.45%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 60, Validation loss: 4.1590
+Epoch 61/100, Average Training Loss: 4.2912, Role Prediction Accuracy: 36.14%
+Epoch 61/100, Validation Loss: 4.1090, Validation Role Accuracy: 37.32%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 61, Validation loss: 4.1090
+Epoch 62/100, Average Training Loss: 4.2160, Role Prediction Accuracy: 37.23%
+Epoch 62/100, Validation Loss: 4.1885, Validation Role Accuracy: 38.31%
+Epoch 63/100, Average Training Loss: 4.1676, Role Prediction Accuracy: 37.41%
+Epoch 63/100, Validation Loss: 4.0864, Validation Role Accuracy: 37.18%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 63, Validation loss: 4.0864
+Epoch 64/100, Average Training Loss: 4.1320, Role Prediction Accuracy: 36.59%
+Epoch 64/100, Validation Loss: 3.9768, Validation Role Accuracy: 37.00%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 64, Validation loss: 3.9768
+Epoch 65/100, Average Training Loss: 4.1208, Role Prediction Accuracy: 37.34%
+Epoch 65/100, Validation Loss: 3.9702, Validation Role Accuracy: 38.38%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 65, Validation loss: 3.9702
+Epoch 66/100, Average Training Loss: 4.0680, Role Prediction Accuracy: 38.12%
+Epoch 66/100, Validation Loss: 3.9336, Validation Role Accuracy: 38.58%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 66, Validation loss: 3.9336
+Epoch 67/100, Average Training Loss: 4.0762, Role Prediction Accuracy: 37.74%
+Epoch 67/100, Validation Loss: 3.8372, Validation Role Accuracy: 40.04%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 67, Validation loss: 3.8372
+Epoch 68/100, Average Training Loss: 3.9844, Role Prediction Accuracy: 38.34%
+Epoch 68/100, Validation Loss: 3.8224, Validation Role Accuracy: 39.46%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 68, Validation loss: 3.8224
+Epoch 69/100, Average Training Loss: 3.9471, Role Prediction Accuracy: 38.46%
+Epoch 69/100, Validation Loss: 3.8423, Validation Role Accuracy: 39.92%
+Epoch 70/100, Average Training Loss: 3.8739, Role Prediction Accuracy: 38.22%
+Epoch 70/100, Validation Loss: 3.7354, Validation Role Accuracy: 40.99%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 70, Validation loss: 3.7354
+Epoch 71/100, Average Training Loss: 3.8084, Role Prediction Accuracy: 39.70%
+Epoch 71/100, Validation Loss: 3.6974, Validation Role Accuracy: 41.34%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 71, Validation loss: 3.6974
+Epoch 72/100, Average Training Loss: 3.8169, Role Prediction Accuracy: 40.36%
+Epoch 72/100, Validation Loss: 3.6433, Validation Role Accuracy: 41.09%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 72, Validation loss: 3.6433
+Epoch 73/100, Average Training Loss: 3.7547, Role Prediction Accuracy: 40.46%
+Epoch 73/100, Validation Loss: 3.6010, Validation Role Accuracy: 42.62%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 73, Validation loss: 3.6010
+Epoch 74/100, Average Training Loss: 3.7476, Role Prediction Accuracy: 39.38%
+Epoch 74/100, Validation Loss: 3.6052, Validation Role Accuracy: 43.15%
+Epoch 75/100, Average Training Loss: 3.7304, Role Prediction Accuracy: 42.10%
+Epoch 75/100, Validation Loss: 3.5816, Validation Role Accuracy: 43.89%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 75, Validation loss: 3.5816
+Epoch 76/100, Average Training Loss: 3.6618, Role Prediction Accuracy: 41.94%
+Epoch 76/100, Validation Loss: 3.6198, Validation Role Accuracy: 43.06%
+Epoch 77/100, Average Training Loss: 3.6510, Role Prediction Accuracy: 42.31%
+Epoch 77/100, Validation Loss: 3.4572, Validation Role Accuracy: 44.79%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 77, Validation loss: 3.4572
+Epoch 78/100, Average Training Loss: 3.6028, Role Prediction Accuracy: 43.00%
+Epoch 78/100, Validation Loss: 3.4560, Validation Role Accuracy: 44.20%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 78, Validation loss: 3.4560
+Epoch 79/100, Average Training Loss: 3.5725, Role Prediction Accuracy: 42.90%
+Epoch 79/100, Validation Loss: 3.4910, Validation Role Accuracy: 45.13%
+Epoch 80/100, Average Training Loss: 3.5334, Role Prediction Accuracy: 43.10%
+Epoch 80/100, Validation Loss: 3.4652, Validation Role Accuracy: 45.25%
+Epoch 81/100, Average Training Loss: 3.4820, Role Prediction Accuracy: 43.71%
+Epoch 81/100, Validation Loss: 3.4131, Validation Role Accuracy: 45.65%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 81, Validation loss: 3.4131
+Epoch 82/100, Average Training Loss: 3.4747, Role Prediction Accuracy: 44.20%
+Epoch 82/100, Validation Loss: 3.4451, Validation Role Accuracy: 45.47%
+Epoch 83/100, Average Training Loss: 3.4836, Role Prediction Accuracy: 44.75%
+Epoch 83/100, Validation Loss: 3.2907, Validation Role Accuracy: 45.39%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 83, Validation loss: 3.2907
+Epoch 84/100, Average Training Loss: 3.4366, Role Prediction Accuracy: 44.11%
+Epoch 84/100, Validation Loss: 3.3070, Validation Role Accuracy: 46.12%
+Epoch 85/100, Average Training Loss: 3.4303, Role Prediction Accuracy: 44.88%
+Epoch 85/100, Validation Loss: 3.3214, Validation Role Accuracy: 46.81%
+Epoch 86/100, Average Training Loss: 3.4401, Role Prediction Accuracy: 44.51%
+Epoch 86/100, Validation Loss: 3.2409, Validation Role Accuracy: 46.60%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 86, Validation loss: 3.2409
+Epoch 87/100, Average Training Loss: 3.3631, Role Prediction Accuracy: 44.88%
+Epoch 87/100, Validation Loss: 3.2747, Validation Role Accuracy: 46.16%
+Epoch 88/100, Average Training Loss: 3.3300, Role Prediction Accuracy: 45.33%
+Epoch 88/100, Validation Loss: 3.2089, Validation Role Accuracy: 47.03%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 88, Validation loss: 3.2089
+Epoch 89/100, Average Training Loss: 3.3122, Role Prediction Accuracy: 44.73%
+Epoch 89/100, Validation Loss: 3.2126, Validation Role Accuracy: 45.35%
+Epoch 90/100, Average Training Loss: 3.2498, Role Prediction Accuracy: 45.85%
+Epoch 90/100, Validation Loss: 3.1874, Validation Role Accuracy: 46.47%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 90, Validation loss: 3.1874
+Epoch 91/100, Average Training Loss: 3.2439, Role Prediction Accuracy: 45.29%
+Epoch 91/100, Validation Loss: 3.1644, Validation Role Accuracy: 46.31%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 91, Validation loss: 3.1644
+Epoch 92/100, Average Training Loss: 3.2451, Role Prediction Accuracy: 44.84%
+Epoch 92/100, Validation Loss: 3.1607, Validation Role Accuracy: 46.08%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 92, Validation loss: 3.1607
+Epoch 93/100, Average Training Loss: 3.2422, Role Prediction Accuracy: 45.79%
+Epoch 93/100, Validation Loss: 3.1838, Validation Role Accuracy: 46.72%
+Epoch 94/100, Average Training Loss: 3.2695, Role Prediction Accuracy: 45.61%
+Epoch 94/100, Validation Loss: 3.1070, Validation Role Accuracy: 45.85%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 94, Validation loss: 3.1070
+Epoch 95/100, Average Training Loss: 3.2046, Role Prediction Accuracy: 46.22%
+Epoch 95/100, Validation Loss: 3.0905, Validation Role Accuracy: 45.79%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 95, Validation loss: 3.0905
+Epoch 96/100, Average Training Loss: 3.1925, Role Prediction Accuracy: 45.30%
+Epoch 96/100, Validation Loss: 3.1224, Validation Role Accuracy: 44.95%
+Epoch 97/100, Average Training Loss: 3.1302, Role Prediction Accuracy: 45.38%
+Epoch 97/100, Validation Loss: 3.0652, Validation Role Accuracy: 46.71%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 97, Validation loss: 3.0652
+Epoch 98/100, Average Training Loss: 3.1593, Role Prediction Accuracy: 46.69%
+Epoch 98/100, Validation Loss: 3.0062, Validation Role Accuracy: 46.82%
+Saved best model and statistics to E:\zdhs_workbench\LLM-agent\C4Gagent\experiment\graph_varity_26_12_9\mixed\arg_designer\in_progress_ef_best_model.pth, Epoch 98, Validation loss: 3.0062
+Epoch 99/100, Average Training Loss: 3.1109, Role Prediction Accuracy: 46.28%
+Epoch 99/100, Validation Loss: 3.1017, Validation Role Accuracy: 45.58%
+Epoch 100/100, Average Training Loss: 3.1128, Role Prediction Accuracy: 46.23%
+Epoch 100/100, Validation Loss: 3.0500, Validation Role Accuracy: 44.89%
+Training completed. Best model at Epoch 98, Validation loss: 3.0062

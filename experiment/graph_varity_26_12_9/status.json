@@ -1,0 +1,39 @@
+{
+ "updated_utc": "2026-12-09T13:12:31Z",
+ "methods": {
+  "gdesigner": {
+   "stage": "距离与置换已完成",
+   "training_replies": {
+    "humaneval": 114,
+    "hotpotqa": 280,
+    "math500": 280,
+    "alfworld": 2492
+   },
+   "total": 3166,
+   "completed_trial_manifests_or_gtd_questions": null
+  },
+  "gtd": {
+   "stage": "距离与置换已完成",
+   "training_replies": {
+    "humaneval": 1320,
+    "hotpotqa": 1440,
+    "math500": 1440,
+    "alfworld": 11148
+   },
+   "total": 15348,
+   "completed_trial_manifests_or_gtd_questions": 80
+  },
+  "arg_designer": {
+   "stage": "距离与置换已完成",
+   "training_replies": {
+    "humaneval": 778,
+    "hotpotqa": 1159,
+    "math500": 1153,
+    "alfworld": 8826
+   },
+   "total": 11916,
+   "completed_trial_manifests_or_gtd_questions": 20
+  }
+ },
+ "complete": true
+}

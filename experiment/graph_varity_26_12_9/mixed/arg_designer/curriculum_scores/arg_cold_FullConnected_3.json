@@ -1,0 +1,738 @@
+[
+  {
+    "id": "HumanEval/18",
+    "roles": [
+      "Bug Fixer",
+      "Doctor",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5a7d07bd554299683c1c640d",
+    "roles": [
+      "Bug Fixer",
+      "Doctor",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 0.0
+  },
+  {
+    "id": "train/algebra/1853.json",
+    "roles": [
+      "Bug Fixer",
+      "Doctor",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "train/pick_two_obj_and_place-Vase-None-DiningTable-227/trial_T20190910_073140_762310",
+    "roles": [
+      "Bug Fixer",
+      "Doctor",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/45",
+    "roles": [
+      "Bug Fixer",
+      "Doctor",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5a88c94a5542993b751ca84f",
+    "roles": [
+      "Bug Fixer",
+      "Doctor",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 0.0
+  },
+  {
+    "id": "train/algebra/24632.json",
+    "roles": [
+      "Bug Fixer",
+      "Doctor",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "train/pick_heat_then_place_in_recep-Potato-None-SideTable-28/trial_T20190907_075944_387797",
+    "roles": [
+      "Bug Fixer",
+      "Doctor",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/23",
+    "roles": [
+      "Bug Fixer",
+      "Doctor",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5a8676025542994775f60773",
+    "roles": [
+      "Bug Fixer",
+      "Doctor",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "train/number_theory/968.json",
+    "roles": [
+      "Bug Fixer",
+      "Doctor",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "train/pick_heat_then_place_in_recep-Potato-None-DiningTable-16/trial_T20190908_015247_818796",
+    "roles": [
+      "Bug Fixer",
+      "Doctor",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/26",
+    "roles": [
+      "Bug Fixer",
+      "Doctor",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5ae61ec75542995703ce8b12",
+    "roles": [
+      "Bug Fixer",
+      "Doctor",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "train/number_theory/7053.json",
+    "roles": [
+      "Bug Fixer",
+      "Doctor",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 0.0
+  },
+  {
+    "id": "train/pick_two_obj_and_place-Book-None-Bed-314/trial_T20190909_103936_240465",
+    "roles": [
+      "Bug Fixer",
+      "Doctor",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/34",
+    "roles": [
+      "Bug Fixer",
+      "Doctor",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5ac52eaf5542994611c8b3fc",
+    "roles": [
+      "Bug Fixer",
+      "Doctor",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "train/number_theory/758.json",
+    "roles": [
+      "Bug Fixer",
+      "Doctor",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "train/pick_heat_then_place_in_recep-Mug-None-CoffeeMachine-14/trial_T20190907_012116_449794",
+    "roles": [
+      "Bug Fixer",
+      "Doctor",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/17",
+    "roles": [
+      "Bug Fixer",
+      "Doctor",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5ade6de555429939a52fe8b5",
+    "roles": [
+      "Bug Fixer",
+      "Doctor",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "train/precalculus/898.json",
+    "roles": [
+      "Bug Fixer",
+      "Doctor",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 0.0
+  },
+  {
+    "id": "train/pick_heat_then_place_in_recep-Tomato-None-CounterTop-26/trial_T20190907_005501_395392",
+    "roles": [
+      "Bug Fixer",
+      "Doctor",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/40",
+    "roles": [
+      "Bug Fixer",
+      "Doctor",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5ae408f855429970de88d892",
+    "roles": [
+      "Bug Fixer",
+      "Doctor",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "train/prealgebra/1304.json",
+    "roles": [
+      "Bug Fixer",
+      "Doctor",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "train/pick_two_obj_and_place-Pencil-None-Desk-327/trial_T20190911_224632_531947",
+    "roles": [
+      "Bug Fixer",
+      "Doctor",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "HumanEval/43",
+    "roles": [
+      "Bug Fixer",
+      "Doctor",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "5add2a7a5542992ae4cec4c5",
+    "roles": [
+      "Bug Fixer",
+      "Doctor",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "train/number_theory/1290.json",
+    "roles": [
+      "Bug Fixer",
+      "Doctor",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  },
+  {
+    "id": "train/pick_and_place_simple-RemoteControl-None-Dresser-217/trial_T20190909_053839_725206",
+    "roles": [
+      "Bug Fixer",
+      "Doctor",
+      "Knowlegable Expert"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "score": 1.0
+  }
+]

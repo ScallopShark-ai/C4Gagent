@@ -1,0 +1,71 @@
+{
+  "feature_dim": 2416,
+  "width": 4,
+  "depth": 10,
+  "prior_basis_sha256": "1f833cc68dc4214cf1909571ea9f8e875b7b6707381ef4bdde1df2953798d79d",
+  "summary": {
+    "HumanEval": {
+      "n": 100,
+      "unique_vectors": 100,
+      "max_width": 4,
+      "max_depth": 10,
+      "depth_frequencies": {
+        "5": 1,
+        "6": 28,
+        "7": 32,
+        "8": 27,
+        "9": 9,
+        "10": 3
+      }
+    },
+    "ALFWorld": {
+      "n": 100,
+      "unique_vectors": 100,
+      "max_width": 3,
+      "max_depth": 7,
+      "depth_frequencies": {
+        "5": 24,
+        "6": 45,
+        "7": 31
+      }
+    }
+  },
+  "views": {
+    "observed": {
+      "frozen_pca": true,
+      "humaneval_rank": 3,
+      "alfworld_rank": 3,
+      "distinct_humaneval": 100,
+      "distinct_alfworld": 100,
+      "shared_projected_positions": 0,
+      "green_points_inside_red_point_hull": 100,
+      "green_points_inside_red_ellipsoid": 100,
+      "green_mesh_vertices_inside_red_ellipsoid": 1256,
+      "green_mesh_vertex_count": 1256,
+      "explained_variance_of_fitted_population": [
+        0.07838532938014149,
+        0.0621637342098205,
+        0.06007685805122797
+      ],
+      "alfworld_fraction_retained": 0.10241603632224744
+    },
+    "full_space": {
+      "frozen_pca": true,
+      "humaneval_rank": 1,
+      "alfworld_rank": 0,
+      "distinct_humaneval": 2,
+      "distinct_alfworld": 1,
+      "shared_projected_positions": 1,
+      "green_points_inside_red_point_hull": null,
+      "green_points_inside_red_ellipsoid": null,
+      "green_mesh_vertices_inside_red_ellipsoid": null,
+      "green_mesh_vertex_count": 1,
+      "explained_variance_of_fitted_population": [
+        0.0076150363164328725,
+        0.0076150363164328725,
+        0.0076150363164328725
+      ],
+      "alfworld_fraction_retained": 0.0
+    }
+  }
+}

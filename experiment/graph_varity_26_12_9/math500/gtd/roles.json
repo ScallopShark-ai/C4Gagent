@@ -1,0 +1,21 @@
+{
+ "working_roles": {
+  "a": "Algorithm Designer",
+  "b": "Bug Fixer",
+  "c": "Programming Expert",
+  "d": "Test Analyst",
+  "e": "Knowlegable Expert",
+  "f": "Critic",
+  "g": "Mathematician",
+  "h": "MathSolver",
+  "i": "ProblemDecomposer",
+  "j": "CalculationChecker",
+  "k": "ProgrammingExpert"
+ },
+ "final": {
+  "role": "FinalRefer",
+  "code": "l"
+ },
+ "tools": {},
+ "worker_space_sha256": "5c0637765c90d31f9156347de36ea6f4b918ecf0dfb73cb4aa0f79b4cedf0fa2"
+}
